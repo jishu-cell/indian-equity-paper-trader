@@ -1,6 +1,6 @@
 # Indian Share Market 15-Day Paper Portfolio (7 × ₹1,00,000 = ₹7,00,000)
 
-[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_1_of_15-0ea5e9?style=for-the-badge)](#)
+[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_2_of_15-0ea5e9?style=for-the-badge)](#)
 
 ![Live Portfolio Summary](./reports/portfolio_banner.svg)
 
@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-06 23:50 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25698.9 (+0.20%) | IndiaVIX 15.06 | USD/INR 92.96`
+- **Updated:** `2026-12-07 00:00 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25698.9 (+0.20%) | IndiaVIX 15.06 | USD/INR 92.96`
 - **Combined Portfolio:** `₹700,000.00` → **`₹700,000.00`** (🟢 **Net P&L:** `₹0.00` / `+0.00%` | **Fees & MTF Int:** `₹0.00`)
 
 ## Live Green/Red P&L Ticker
@@ -38,5 +38,5 @@
 | *None yet* | - | - | - | - | - | Waiting for exits |
 
 ## Risk Manager & Decision Log
-- **[2026-12-06 23:50 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-07 00:00 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-06 23:21 IST]** Initialized 15-Day Indian Share Market Paper Portfolio (7 x ₹1,00,000 = ₹7,00,000) from 2026-12-06 to 2026-12-20.
