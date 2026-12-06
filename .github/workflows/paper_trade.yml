@@ -1,0 +1,34 @@
+name: Indian Share Market 15-Day Cloud Paper Trader
+
+on:
+  schedule:
+    # Runs every 10 minutes during NSE market hours (Mon-Fri 09:00-16:29 IST = 03:30-10:59 UTC)
+    - cron: '*/10 3-10 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  equity-paper-trade:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Indian Share Market 15-Day Paper Trader Cycle
+        run: |
+          python equity_paper_trader.py run
+
+      - name: Commit updated portfolio state and reports
+        run: |
+          git config user.name "indian-equity-paper-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state/ reports/ README.md
+          git diff --staged --quiet || git commit -m "Update Indian Equity 15-day paper portfolio ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push
