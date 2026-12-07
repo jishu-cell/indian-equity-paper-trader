@@ -8,37 +8,38 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 09:53 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25761.35 (+0.24%) | IndiaVIX 15.16 | USD/INR 92.8`
-- **Combined Portfolio:** `₹700,000.00` → **`₹682,640.04`** (🔴 **Net P&L:** `-₹17,359.96` / `-2.48%` | **Fees & MTF Int:** `₹420.45`)
+- **Updated:** `2026-12-07 09:55 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25766.4 (+0.26%) | IndiaVIX 15.13 | USD/INR 92.83`
+- **Combined Portfolio:** `₹700,000.00` → **`₹682,427.30`** (🔴 **Net P&L:** `-₹17,572.70` / `-2.51%` | **Fees & MTF Int:** `₹474.43`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹682,640.04 | Net P&L: -₹17,359.96 (-2.48%) | Cash: ₹454,502.76 | Margin: ₹245,076.79
+- TOTAL   | ₹682,427.30 | Net P&L: -₹17,572.70 (-2.51%) | Cash: ₹426,479.78 | Margin: ₹273,045.79
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
 | Account / Trading Type | Capital | Equity | Net P&L | Free Cash | Margin Locked | W / L | Max DD |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **INTRADAY_ORB** | ₹100,000.00 | ₹98,630.66 | 🔴 **-₹1,369.34** (-1.37%) | ₹38,272.66 | ₹61,675.00 | 0W / 0L | 1.41% |
+| **INTRADAY_ORB** | ₹100,000.00 | ₹98,792.66 | 🔴 **-₹1,207.34** (-1.21%) | ₹38,272.66 | ₹61,675.00 | 0W / 0L | 1.56% |
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **SWING_1H_1D** | ₹100,000.00 | ₹99,963.18 | 🔴 **-₹36.82** (-0.04%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 0.44% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹99,994.51 | 🔴 **-₹5.49** (-0.01%) | ₹69,297.67 | ₹30,591.44 | 0W / 0L | 0.29% |
-| **FNO_OPTIONS** | ₹100,000.00 | ₹100,754.85 | 🟢 **+₹754.85** (+0.75%) | ₹77,480.85 | ₹22,449.15 | 0W / 0L | 3.18% |
-| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹83,296.84 | 🔴 **-₹16,703.16** (-16.70%) | ₹55,938.00 | ₹44,000.00 | 0W / 0L | 16.82% |
+| **SWING_1H_1D** | ₹100,000.00 | ₹99,852.18 | 🔴 **-₹147.82** (-0.15%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 0.44% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹99,995.31 | 🔴 **-₹4.69** (-0.00%) | ₹69,297.67 | ₹30,591.44 | 0W / 0L | 0.29% |
+| **FNO_OPTIONS** | ₹100,000.00 | ₹100,527.45 | 🟢 **+₹527.45** (+0.53%) | ₹77,480.85 | ₹22,449.15 | 0W / 0L | 3.18% |
+| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹83,259.70 | 🔴 **-₹16,740.30** (-16.74%) | ₹27,915.02 | ₹71,969.00 | 0W / 0L | 16.82% |
 
-## Active Open Positions (9)
+## Active Open Positions (10)
 | Account | Instrument & Side | Qty & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` | x50 (₹43,300.00) | 866.00 | 866.00 | 842.25 / 901.60 / 932.45 | 🟢 ₹0.00 |
-| **SWING_1H_1D** | ICICIBANK (CNC) `LONG` | x26 (₹43,061.20) | 1656.20 | 1659.60 | 1610.40 / 1724.90 / 1784.45 | 🟢 +₹88.40 |
-| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1659.60 | 1604.90 / 1733.15 / 1810.10 | 🟢 +₹78.20 |
-| **POSITIONAL_MTF** | SBIN (MTF 2.5x) `LONG` | x34 (₹15,354.40) | 1129.00 | 1129.80 | 1094.05 / 1181.40 / 1233.80 | 🟢 +₹27.20 |
-| **FNO_OPTIONS** | NIFTY Bull Call 25800/26250 CE `DEBIT_SPREAD` | x1 (₹10,922.25) | 145.63 | 145.90 | 80.10 / 211.16 / 283.98 | 🟢 +₹20.25 |
-| **FNO_OPTIONS** | BANKNIFTY Bull Call 64100/65200 CE `DEBIT_SPREAD` | x1 (₹11,526.90) | 384.23 | 411.05 | 211.33 / 557.13 / 749.25 | 🟢 +₹804.60 |
-| **ARBITRAGE_PAIR** | HAL/BEL (Defence PSU Pair) `SHORT_SPREAD` | x1 (₹44,000.00) | 1310.10 | 1303.88 | 1333.68 / 1310.10 / 1281.28 | 🔴 -₹16,641.16 |
-| **INTRADAY_ORB** | SUNPHARMA (MIS 5x) `LONG` | x90 (₹34,389.00) | 1910.50 | 1901.20 | 1897.30 / 1930.30 / 1947.45 | 🔴 -₹837.00 |
-| **INTRADAY_ORB** | MARUTI (MIS 5x) `LONG` | x10 (₹27,286.00) | 13643.00 | 13595.00 | 13531.20 / 13810.70 / 13956.05 | 🔴 -₹480.00 |
+| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` | x50 (₹43,300.00) | 866.00 | 864.30 | 842.25 / 901.60 / 932.45 | 🔴 -₹85.00 |
+| **SWING_1H_1D** | ICICIBANK (CNC) `LONG` | x26 (₹43,061.20) | 1656.20 | 1658.60 | 1610.40 / 1724.90 / 1784.45 | 🟢 +₹62.40 |
+| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1658.60 | 1604.90 / 1733.15 / 1810.10 | 🟢 +₹55.20 |
+| **POSITIONAL_MTF** | SBIN (MTF 2.5x) `LONG` | x34 (₹15,354.40) | 1129.00 | 1130.50 | 1094.05 / 1181.40 / 1233.80 | 🟢 +₹51.00 |
+| **FNO_OPTIONS** | NIFTY Bull Call 25800/26250 CE `DEBIT_SPREAD` | x1 (₹10,922.25) | 145.63 | 144.82 | 80.10 / 211.16 / 283.98 | 🔴 -₹60.75 |
+| **FNO_OPTIONS** | BANKNIFTY Bull Call 64100/65200 CE `DEBIT_SPREAD` | x1 (₹11,526.90) | 384.23 | 406.17 | 211.33 / 557.13 / 749.25 | 🟢 +₹658.20 |
+| **ARBITRAGE_PAIR** | HAL/BEL (Defence PSU Pair) `SHORT_SPREAD` | x1 (₹44,000.00) | 1310.10 | 1302.88 | 1333.68 / 1310.10 / 1281.28 | 🔴 -₹16,624.32 |
+| **INTRADAY_ORB** | SUNPHARMA (MIS 5x) `LONG` | x90 (₹34,389.00) | 1910.50 | 1902.00 | 1897.30 / 1930.30 / 1947.45 | 🔴 -₹765.00 |
+| **INTRADAY_ORB** | MARUTI (MIS 5x) `LONG` | x10 (₹27,286.00) | 13643.00 | 13604.00 | 13531.20 / 13810.70 / 13956.05 | 🔴 -₹390.00 |
+| **ARBITRAGE_PAIR** | TCS/INFY (IT Largecap Pair) `LONG_SPREAD` | x1 (₹27,969.00) | 215.06 | 215.06 | 211.19 / 215.06 / 219.79 | 🟢 ₹0.00 |
 
 ## Recent Closed Trades (0)
 | Account | Instrument & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -46,6 +47,7 @@
 | *None yet* | - | - | - | - | - | Waiting for exits |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 09:55 IST]** [ARBITRAGE_PAIR] OPENED TCS/INFY LONG_SPREAD @ ratio 215.06 | Margin ₹27,969
 - **[2026-12-07 09:49 IST]** [INTRADAY_ORB] OPENED MARUTI LONG x10 @ 13643.00 | SL 13531.20 | T1 13810.70 | T2 13956.05 (09:45 ORB Long + VWAP)
 - **[2026-12-07 09:46 IST]** [INTRADAY_ORB] OPENED SUNPHARMA LONG x90 @ 1910.50 | SL 1897.30 | T1 1930.30 | T2 1947.45 (09:45 ORB Long + VWAP)
 - **[2026-12-07 09:21 IST]** [ARBITRAGE_PAIR] OPENED HAL/BEL SHORT_SPREAD @ ratio 1310.10 | Margin ₹44,000
