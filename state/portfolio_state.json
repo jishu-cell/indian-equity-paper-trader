@@ -5,8 +5,8 @@
   "duration_days": 15,
   "day_number": 2,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-07 07:11 IST",
-  "last_updated_ts": 1796607699,
+  "last_updated_ist": "2026-12-07 07:22 IST",
+  "last_updated_ts": 1796608335,
   "starting_capital": 700000.0,
   "equity": 700000.0,
   "cash_inr": 700000.0,
@@ -304,6 +304,10 @@
     {
       "time_ist": "2026-12-07 07:11 IST",
       "equity": 700000.0
+    },
+    {
+      "time_ist": "2026-12-07 07:22 IST",
+      "equity": 700000.0
     }
   ],
   "decision_logs": [
@@ -312,7 +316,7 @@
       "message": "Initialized 15-Day Indian Share Market Paper Portfolio (7 x ₹1,00,000 = ₹7,00,000) from 2026-12-06 to 2026-12-20."
     },
     {
-      "time_ist": "2026-12-07 07:11 IST",
+      "time_ist": "2026-12-07 07:22 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
     }
   ]
