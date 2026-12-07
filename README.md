@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 09:18 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25745.8 (+0.18%) | IndiaVIX 15.23 | USD/INR 92.86`
-- **Combined Portfolio:** `₹700,000.00` → **`₹700,000.00`** (🟢 **Net P&L:** `₹0.00` / `+0.00%` | **Fees & MTF Int:** `₹0.00`)
+- **Updated:** `2026-12-07 09:21 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25786.9 (+0.34%) | IndiaVIX 15.13 | USD/INR 92.87`
+- **Combined Portfolio:** `₹700,000.00` → **`₹699,631.89`** (🔴 **Net P&L:** `-₹368.11` / `-0.05%` | **Fees & MTF Int:** `₹368.11`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ TOTAL   | ₹700,000.00 | Net P&L: ₹0.00 (+0.00%) | Cash: ₹700,000.00 | Margin: ₹0.00
+- TOTAL   | ₹699,631.89 | Net P&L: -₹368.11 (-0.05%) | Cash: ₹516,230.10 | Margin: ₹183,401.79
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -22,15 +22,21 @@
 | **INTRADAY_ORB** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **SWING_1H_1D** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **FNO_OPTIONS** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
+| **SWING_1H_1D** | ₹100,000.00 | ₹99,874.78 | 🔴 **-₹125.22** (-0.13%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 0.13% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹99,889.11 | 🔴 **-₹110.89** (-0.11%) | ₹69,297.67 | ₹30,591.44 | 0W / 0L | 0.11% |
+| **FNO_OPTIONS** | ₹100,000.00 | ₹99,930.00 | 🔴 **-₹70.00** (-0.07%) | ₹77,480.85 | ₹22,449.15 | 0W / 0L | 0.07% |
+| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹99,938.00 | 🔴 **-₹62.00** (-0.06%) | ₹55,938.00 | ₹44,000.00 | 0W / 0L | 0.06% |
 
-## Active Open Positions (0)
+## Active Open Positions (7)
 | Account | Instrument & Side | Qty & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| *None* | - | - | - | - | - | Waiting for NSE market hours |
+| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` | x50 (₹43,300.00) | 866.00 | 866.00 | 842.25 / 901.60 / 932.45 | 🟢 ₹0.00 |
+| **SWING_1H_1D** | ICICIBANK (CNC) `LONG` | x26 (₹43,061.20) | 1656.20 | 1656.20 | 1610.40 / 1724.90 / 1784.45 | 🟢 ₹0.00 |
+| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1656.20 | 1604.90 / 1733.15 / 1810.10 | 🟢 ₹0.00 |
+| **POSITIONAL_MTF** | SBIN (MTF 2.5x) `LONG` | x34 (₹15,354.40) | 1129.00 | 1129.00 | 1094.05 / 1181.40 / 1233.80 | 🟢 ₹0.00 |
+| **FNO_OPTIONS** | NIFTY Bull Call 25800/26250 CE `DEBIT_SPREAD` | x1 (₹10,922.25) | 145.63 | 145.63 | 80.10 / 211.16 / 283.98 | 🟢 ₹0.00 |
+| **FNO_OPTIONS** | BANKNIFTY Bull Call 64100/65200 CE `DEBIT_SPREAD` | x1 (₹11,526.90) | 384.23 | 384.23 | 211.33 / 557.13 / 749.25 | 🟢 ₹0.00 |
+| **ARBITRAGE_PAIR** | HAL/BEL (Defence PSU Pair) `SHORT_SPREAD` | x1 (₹44,000.00) | 1310.10 | 1310.10 | 1333.68 / 1310.10 / 1281.28 | 🟢 ₹0.00 |
 
 ## Recent Closed Trades (0)
 | Account | Instrument & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -38,5 +44,12 @@
 | *None yet* | - | - | - | - | - | Waiting for exits |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 09:21 IST]** [ARBITRAGE_PAIR] OPENED HAL/BEL SHORT_SPREAD @ ratio 1310.10 | Margin ₹44,000
+- **[2026-12-07 09:21 IST]** [FNO_OPTIONS] OPENED BANKNIFTY Bull Call 64100/65200 CE x1 lots @ ₹384.23 | Margin ₹11,527
+- **[2026-12-07 09:21 IST]** [FNO_OPTIONS] OPENED NIFTY Bull Call 25800/26250 CE x1 lots @ ₹145.63 | Margin ₹10,922
+- **[2026-12-07 09:21 IST]** [POSITIONAL_MTF] OPENED SBIN LONG x34 @ 1129.00 | SL 1094.05 | T1 1181.40 | T2 1233.80 (MTF 2.5x Stage Leader)
+- **[2026-12-07 09:21 IST]** [POSITIONAL_MTF] OPENED ICICIBANK LONG x23 @ 1656.20 | SL 1604.90 | T1 1733.15 | T2 1810.10 (MTF 2.5x Stage Leader)
+- **[2026-12-07 09:21 IST]** [SWING_1H_1D] OPENED ICICIBANK LONG x26 @ 1656.20 | SL 1610.40 | T1 1724.90 | T2 1784.45 (1H+1D EMA20 Trend Swing)
+- **[2026-12-07 09:21 IST]** [SWING_1H_1D] OPENED HDFCBANK LONG x50 @ 866.00 | SL 842.25 | T1 901.60 | T2 932.45 (1H+1D EMA20 Trend Swing)
 - **[2026-12-07 09:08 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-06 23:21 IST]** Initialized 15-Day Indian Share Market Paper Portfolio (7 x ₹1,00,000 = ₹7,00,000) from 2026-12-06 to 2026-12-20.
