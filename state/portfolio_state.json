@@ -5,8 +5,8 @@
   "duration_days": 15,
   "day_number": 2,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-07 08:57 IST",
-  "last_updated_ts": 1796614064,
+  "last_updated_ist": "2026-12-07 09:08 IST",
+  "last_updated_ts": 1796614700,
   "starting_capital": 700000.0,
   "equity": 700000.0,
   "cash_inr": 700000.0,
@@ -18,7 +18,7 @@
   "max_drawdown_pct": 0.0,
   "wins": 0,
   "losses": 0,
-  "macro_regime": "NORMAL | NIFTY 25698.9 (+0.20%) | IndiaVIX 15.06 | USD/INR 92.96",
+  "macro_regime": "NORMAL | NIFTY 25698.9 (+0.20%) | IndiaVIX 15.06 | USD/INR 92.94",
   "shock_mode": false,
   "india_vix": 15.06,
   "accounts": {
@@ -344,6 +344,10 @@
     {
       "time_ist": "2026-12-07 08:57 IST",
       "equity": 700000.0
+    },
+    {
+      "time_ist": "2026-12-07 09:08 IST",
+      "equity": 700000.0
     }
   ],
   "decision_logs": [
@@ -352,7 +356,7 @@
       "message": "Initialized 15-Day Indian Share Market Paper Portfolio (7 x ₹1,00,000 = ₹7,00,000) from 2026-12-06 to 2026-12-20."
     },
     {
-      "time_ist": "2026-12-07 08:57 IST",
+      "time_ist": "2026-12-07 09:08 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
     }
   ]
