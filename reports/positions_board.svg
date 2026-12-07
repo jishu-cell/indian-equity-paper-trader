@@ -9,36 +9,36 @@
 <text x="20" y="78" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">SWING_1H_1D | HDFCBANK (CNC)</text>
 <text x="315" y="78" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x50</text>
 <text x="455" y="78" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">866.00</text>
-<text x="580" y="78" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">865.45</text>
-<text x="775" y="78" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹27.50</text>
+<text x="580" y="78" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">864.00</text>
+<text x="775" y="78" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹100.00</text>
 <text x="20" y="112" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">SWING_1H_1D | ICICIBANK (CNC)</text>
 <text x="315" y="112" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x26</text>
 <text x="455" y="112" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1656.20</text>
-<text x="580" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1654.30</text>
-<text x="775" y="112" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹49.40</text>
+<text x="580" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1653.40</text>
+<text x="775" y="112" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹72.80</text>
 <text x="20" y="146" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | ICICIBANK (MTF 2.5x)</text>
 <text x="315" y="146" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x23</text>
 <text x="455" y="146" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1656.20</text>
-<text x="580" y="146" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1654.30</text>
-<text x="775" y="146" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹43.70</text>
+<text x="580" y="146" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1653.40</text>
+<text x="775" y="146" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹64.40</text>
 <text x="20" y="180" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | SBIN (MTF 2.5x)</text>
 <text x="315" y="180" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x34</text>
 <text x="455" y="180" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1129.00</text>
-<text x="580" y="180" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1127.80</text>
-<text x="775" y="180" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹40.80</text>
+<text x="580" y="180" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1128.00</text>
+<text x="775" y="180" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹34.00</text>
 <text x="20" y="214" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | NIFTY Bull Call 25800/26250 CE</text>
 <text x="315" y="214" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
 <text x="455" y="214" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">145.63</text>
-<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">137.86</text>
-<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹582.75</text>
+<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">130.46</text>
+<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹1,137.75</text>
 <text x="20" y="248" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | BANKNIFTY Bull Call 64100/65200 CE</text>
 <text x="315" y="248" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
 <text x="455" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">384.23</text>
-<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">351.85</text>
-<text x="775" y="248" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹971.40</text>
+<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">368.18</text>
+<text x="775" y="248" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹481.50</text>
 <text x="20" y="282" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | HAL/BEL (Defence PSU Pair)</text>
 <text x="315" y="282" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">SHORT_SPREAD x1</text>
 <text x="455" y="282" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1310.10</text>
-<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1308.88</text>
-<text x="775" y="282" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹16,725.29</text>
+<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1305.33</text>
+<text x="775" y="282" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹16,665.70</text>
 </svg>
