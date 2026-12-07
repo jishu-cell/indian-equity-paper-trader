@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 09:08 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25698.9 (+0.20%) | IndiaVIX 15.06 | USD/INR 92.94`
+- **Updated:** `2026-12-07 09:15 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25730.95 (+0.12%) | IndiaVIX 15.18 | USD/INR 92.89`
 - **Combined Portfolio:** `₹700,000.00` → **`₹700,000.00`** (🟢 **Net P&L:** `₹0.00` / `+0.00%` | **Fees & MTF Int:** `₹0.00`)
 
 ## Live Green/Red P&L Ticker
