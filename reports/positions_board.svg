@@ -29,13 +29,13 @@
 <text x="20" y="214" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | NIFTY Bull Call 25800/26250 CE</text>
 <text x="315" y="214" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
 <text x="455" y="214" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">145.63</text>
-<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">126.34</text>
-<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹1,446.75</text>
+<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">126.33</text>
+<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹1,447.50</text>
 <text x="20" y="248" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | BANKNIFTY Bull Call 64100/65200 CE</text>
 <text x="315" y="248" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
 <text x="455" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">384.23</text>
-<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">404.71</text>
-<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹614.40</text>
+<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">404.67</text>
+<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹613.20</text>
 <text x="20" y="282" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | HAL/BEL (Defence PSU Pair)</text>
 <text x="315" y="282" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">SHORT_SPREAD x1</text>
 <text x="455" y="282" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1310.10</text>
