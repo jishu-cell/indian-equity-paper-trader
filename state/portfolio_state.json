@@ -5,8 +5,8 @@
   "duration_days": 15,
   "day_number": 5,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-10 16:17 IST",
-  "last_updated_ts": 1796899649,
+  "last_updated_ist": "2026-12-10 17:54 IST",
+  "last_updated_ts": 1796905446,
   "starting_capital": 700000.0,
   "equity": 683965.93,
   "cash_inr": 493827.05,
@@ -18,7 +18,7 @@
   "max_drawdown_pct": 2.88,
   "wins": 5,
   "losses": 10,
-  "macro_regime": "NORMAL | NIFTY 25719.45 (-0.94%) | IndiaVIX 14.52 | USD/INR 92.76",
+  "macro_regime": "NORMAL | NIFTY 25719.45 (-0.94%) | IndiaVIX 14.52 | USD/INR 92.68",
   "shock_mode": false,
   "india_vix": 14.52,
   "accounts": {
@@ -1206,6 +1206,10 @@
     {
       "time_ist": "2026-12-10 16:17 IST",
       "equity": 683965.93
+    },
+    {
+      "time_ist": "2026-12-10 17:54 IST",
+      "equity": 683965.93
     }
   ],
   "decision_logs": [
@@ -1450,7 +1454,7 @@
       "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
     },
     {
-      "time_ist": "2026-12-10 16:17 IST",
+      "time_ist": "2026-12-10 17:54 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
     }
   ]

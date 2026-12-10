@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 16:17 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25719.45 (-0.94%) | IndiaVIX 14.52 | USD/INR 92.76`
+- **Updated:** `2026-12-10 17:54 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25719.45 (-0.94%) | IndiaVIX 14.52 | USD/INR 92.68`
 - **Combined Portfolio:** `₹700,000.00` → **`₹683,965.93`** (🔴 **Net P&L:** `-₹16,034.07` / `-2.29%` | **Fees & MTF Int:** `₹1,640.39`)
 
 ## Live Green/Red P&L Ticker
@@ -57,7 +57,7 @@
 | **INTRADAY_ORB** | MARUTI (MIS 5x) `LONG` x10 | 13643.00 → 13531.20 | `STOP_LOSS` | ₹60.59 | 🔴 -₹1,178.59 | 2026-12-07 12:00 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-10 16:17 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-10 17:54 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-10 16:17 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
 - **[2026-12-10 15:15 IST]** [INTRADAY_ORB] CLOSED TATASTEEL (MIS 5x) SHORT x1275 (EOD_SQUARE_OFF_1515) | 162.70 -> 162.05 | Net: ₹+746.77
 - **[2026-12-10 14:26 IST]** OFFLINE CATCH-UP: Replayed 13 missed 15m bars cleanly.
