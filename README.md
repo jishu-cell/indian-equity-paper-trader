@@ -1,6 +1,6 @@
 # Indian Share Market 15-Day Paper Portfolio (7 × ₹1,00,000 = ₹7,00,000)
 
-[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_6_of_15-0ea5e9?style=for-the-badge)](#)
+[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_9_of_15-0ea5e9?style=for-the-badge)](#)
 
 ![Live Portfolio Summary](./reports/portfolio_banner.svg)
 
@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-11 17:23 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25921.8 (+0.79%) | IndiaVIX 14.85 | USD/INR 92.42`
-- **Combined Portfolio:** `₹700,000.00` → **`₹688,627.95`** (🔴 **Net P&L:** `-₹11,372.05` / `-1.62%` | **Fees & MTF Int:** `₹2,083.53`)
+- **Updated:** `2026-12-14 10:19 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25940.2 (+0.07%) | IndiaVIX 14.85 | USD/INR 92.42`
+- **Combined Portfolio:** `₹700,000.00` → **`₹679,576.16`** (🔴 **Net P&L:** `-₹20,423.84` / `-2.92%` | **Fees & MTF Int:** `₹2,140.11`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹688,627.95 | Net P&L: -₹11,372.05 (-1.62%) | Cash: ₹512,272.71 | Margin: ₹161,549.79
+- TOTAL   | ₹679,576.16 | Net P&L: -₹20,423.84 (-2.92%) | Cash: ₹512,216.13 | Margin: ₹161,549.79
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -22,21 +22,21 @@
 | **INTRADAY_ORB** | ₹100,000.00 | ₹99,721.83 | 🔴 **-₹278.17** (-0.28%) | ₹99,721.83 | ₹0.00 | 7W / 7L | 4.08% |
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **SWING_1H_1D** | ₹100,000.00 | ₹100,420.08 | 🟢 **+₹420.08** (+0.42%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 1.95% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹100,631.07 | 🟢 **+₹631.07** (+0.63%) | ₹69,222.23 | ₹30,591.44 | 0W / 0L | 1.24% |
-| **FNO_OPTIONS** | ₹100,000.00 | ₹91,982.35 | 🔴 **-₹8,017.65** (-8.02%) | ₹66,611.80 | ₹22,401.45 | 0W / 2L | 21.98% |
-| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹95,872.62 | 🔴 **-₹4,127.38** (-4.13%) | ₹63,203.27 | ₹22,195.70 | 1W / 2L | 16.82% |
+| **SWING_1H_1D** | ₹100,000.00 | ₹100,605.98 | 🟢 **+₹605.98** (+0.61%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 1.95% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹99,963.09 | 🔴 **-₹36.91** (-0.04%) | ₹69,165.65 | ₹30,591.44 | 0W / 0L | 1.24% |
+| **FNO_OPTIONS** | ₹100,000.00 | ₹83,343.55 | 🔴 **-₹16,656.45** (-16.66%) | ₹66,611.80 | ₹22,401.45 | 0W / 2L | 26.95% |
+| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹95,941.71 | 🔴 **-₹4,058.29** (-4.06%) | ₹63,203.27 | ₹22,195.70 | 1W / 2L | 16.82% |
 
 ## Active Open Positions (7)
 | Account | Instrument & Side | Qty & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` | x50 (₹43,300.00) | 866.00 | 867.65 | 842.25 / 901.60 / 932.45 | 🟢 +₹82.50 |
-| **SWING_1H_1D** | ICICIBANK (CNC) `LONG` | x26 (₹43,061.20) | 1656.20 | 1674.00 | 1610.40 / 1724.90 / 1784.45 | 🟢 +₹462.80 |
-| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1674.00 | 1604.90 / 1733.15 / 1810.10 | 🟢 +₹409.40 |
-| **POSITIONAL_MTF** | SBIN (MTF 2.5x) `LONG` | x34 (₹15,354.40) | 1129.00 | 1141.00 | 1094.05 / 1181.40 / 1233.80 | 🟢 +₹408.00 |
-| **ARBITRAGE_PAIR** | HDFCBANK/ICICIBANK (Private Bank Pair) `LONG_SPREAD` | x1 (₹22,195.70) | 51.65 | 51.83 | 50.72 / 51.65 / 52.79 | 🟢 +₹10,473.65 |
-| **FNO_OPTIONS** | NIFTY Bull Call 25900/26350 CE `DEBIT_SPREAD` | x1 (₹11,090.25) | 147.87 | 155.83 | 81.33 / 214.41 / 288.35 | 🟢 +₹597.00 |
-| **FNO_OPTIONS** | BANKNIFTY Bull Call 64300/65400 CE `DEBIT_SPREAD` | x1 (₹11,311.20) | 377.04 | 456.11 | 207.37 / 546.71 / 735.23 | 🟢 +₹2,372.10 |
+| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` | x50 (₹43,300.00) | 866.00 | 872.20 | 842.25 / 901.60 / 932.45 | 🟢 +₹310.00 |
+| **SWING_1H_1D** | ICICIBANK (CNC) `LONG` | x26 (₹43,061.20) | 1656.20 | 1672.40 | 1610.40 / 1724.90 / 1784.45 | 🟢 +₹421.20 |
+| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1672.40 | 1604.90 / 1733.15 / 1810.10 | 🟢 +₹372.60 |
+| **POSITIONAL_MTF** | SBIN (MTF 2.5x) `LONG` | x34 (₹15,354.40) | 1129.00 | 1124.10 | 1094.05 / 1181.40 / 1233.80 | 🔴 -₹166.60 |
+| **ARBITRAGE_PAIR** | HDFCBANK/ICICIBANK (Private Bank Pair) `LONG_SPREAD` | x1 (₹22,195.70) | 51.65 | 52.15 | 50.72 / 51.65 / 52.79 | 🟢 +₹10,542.74 |
+| **FNO_OPTIONS** | NIFTY Bull Call 25900/26350 CE `DEBIT_SPREAD` | x1 (₹11,090.25) | 147.87 | 109.15 | 81.33 / 214.41 / 288.35 | 🔴 -₹2,904.00 |
+| **FNO_OPTIONS** | BANKNIFTY Bull Call 64300/65400 CE `DEBIT_SPREAD` | x1 (₹11,311.20) | 377.04 | 284.85 | 207.37 / 546.71 / 735.23 | 🔴 -₹2,765.70 |
 
 ## Recent Closed Trades (19)
 | Account | Instrument & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -58,6 +58,7 @@
 | **INTRADAY_ORB** | LT (MIS 5x) `LONG` x50 | 4179.00 → 4155.75 | `STOP_LOSS` | ₹82.34 | 🔴 -₹1,244.84 | 2026-12-08 15:00 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-14 10:19 IST]** OFFLINE CATCH-UP: Replayed 9 missed 15m bars cleanly.
 - **[2026-12-11 17:23 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-11 15:47 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2026-12-11 15:30 IST]** [ARBITRAGE_PAIR] CLOSED TCS/INFY (IT Largecap Pair) LONG_SPREAD x1 (PAIR_TARGET) | 215.06 -> 219.82 | Net: ₹+13,089.67
@@ -69,4 +70,3 @@
 - **[2026-12-11 14:00 IST]** [INTRADAY_ORB] OPENED HDFCBANK LONG x206 @ 867.40 | SL 862.15 | T1 875.30 | T2 882.10 (09:45 ORB Long + VWAP)
 - **[2026-12-11 14:00 IST]** OFFLINE CATCH-UP: Replayed 11 missed 15m bars cleanly.
 - **[2026-12-11 12:30 IST]** [INTRADAY_ORB] CLOSED TRENT (MIS 5x) SHORT x53 (STOP_LOSS) | 3215.00 -> 3237.50 | Net: ₹-1,263.98
-- **[2026-12-11 11:52 IST]** [INTRADAY_ORB] OPENED TRENT SHORT x53 @ 3215.00 | SL 3237.50 | T1 3181.20 | T2 3151.95 (09:45 ORB Short + VWAP)
