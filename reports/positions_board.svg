@@ -34,13 +34,13 @@
 <text x="20" y="248" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | NIFTY Bull Call 25850/26300 CE</text>
 <text x="315" y="248" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
 <text x="455" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">149.68</text>
-<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">173.31</text>
-<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹1,772.25</text>
+<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">156.44</text>
+<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹507.00</text>
 <text x="20" y="282" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | BANKNIFTY Bull Call 64200/65300 CE</text>
 <text x="315" y="282" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
 <text x="455" y="282" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">355.68</text>
-<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">350.52</text>
-<text x="775" y="282" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹154.80</text>
+<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">291.45</text>
+<text x="775" y="282" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹1,926.90</text>
 <text x="20" y="316" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | HDFCBANK/ICICIBANK (Private Bank Pair)</text>
 <text x="315" y="316" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">SHORT_SPREAD x1</text>
 <text x="455" y="316" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">52.94</text>
