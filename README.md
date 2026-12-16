@@ -1,6 +1,6 @@
 # Indian Share Market 15-Day Paper Portfolio (7 × ₹1,00,000 = ₹7,00,000)
 
-[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_10_of_15-0ea5e9?style=for-the-badge)](#)
+[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_11_of_15-0ea5e9?style=for-the-badge)](#)
 
 ![Live Portfolio Summary](./reports/portfolio_banner.svg)
 
@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-15 17:32 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25900.6 (-0.12%) | IndiaVIX 14.24 | USD/INR 91.99`
-- **Combined Portfolio:** `₹700,000.00` → **`₹665,623.20`** (🔴 **Net P&L:** `-₹34,376.80` / `-4.91%` | **Fees & MTF Int:** `₹3,220.54`)
+- **Updated:** `2026-12-16 09:09 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25791.15 (-0.54%) | IndiaVIX 14.24 | USD/INR 92.02`
+- **Combined Portfolio:** `₹700,000.00` → **`₹664,478.89`** (🔴 **Net P&L:** `-₹35,521.11` / `-5.07%` | **Fees & MTF Int:** `₹3,239.40`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹665,623.20 | Net P&L: -₹34,376.80 (-4.91%) | Cash: ₹466,611.83 | Margin: ₹202,643.68
+- TOTAL   | ₹664,478.89 | Net P&L: -₹35,521.11 (-5.07%) | Cash: ₹466,592.97 | Margin: ₹202,643.68
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,8 +23,8 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹101,604.05 | 🟢 **+₹1,604.05** (+1.60%) | ₹101,604.05 | ₹0.00 | 2W / 0L | 0.33% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹100,578.58 | 🟢 **+₹578.58** (+0.58%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 1.95% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹99,671.73 | 🔴 **-₹328.27** (-0.33%) | ₹69,146.79 | ₹30,591.44 | 0W / 0L | 1.24% |
-| **FNO_OPTIONS** | ₹100,000.00 | ₹76,343.15 | 🔴 **-₹23,656.85** (-23.66%) | ₹55,866.65 | ₹21,896.40 | 0W / 4L | 33.09% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹99,652.87 | 🔴 **-₹347.13** (-0.35%) | ₹69,127.93 | ₹30,591.44 | 0W / 0L | 1.24% |
+| **FNO_OPTIONS** | ₹100,000.00 | ₹75,217.70 | 🔴 **-₹24,782.30** (-24.78%) | ₹55,866.65 | ₹21,896.40 | 0W / 4L | 34.07% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹93,081.83 | 🔴 **-₹6,918.17** (-6.92%) | ₹32,136.90 | ₹63,794.64 | 2W / 2L | 16.82% |
 
 ## Active Open Positions (8)
@@ -35,8 +35,8 @@
 | **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1667.50 | 1604.90 / 1733.15 / 1810.10 | 🟢 +₹259.90 |
 | **POSITIONAL_MTF** | SBIN (MTF 2.5x) `LONG` | x34 (₹15,354.40) | 1129.00 | 1119.40 | 1094.05 / 1181.40 / 1233.80 | 🔴 -₹326.40 |
 | **ARBITRAGE_PAIR** | HAL/BEL (Defence PSU Pair) `LONG_SPREAD` | x1 (₹31,601.63) | 1286.47 | 1290.58 | 1263.31 / 1286.47 / 1314.77 | 🟢 +₹12,123.70 |
-| **FNO_OPTIONS** | NIFTY Bull Call 25850/26300 CE `DEBIT_SPREAD` | x1 (₹11,226.00) | 149.68 | 156.44 | 82.32 / 217.04 / 291.88 | 🟢 +₹507.00 |
-| **FNO_OPTIONS** | BANKNIFTY Bull Call 64200/65300 CE `DEBIT_SPREAD` | x1 (₹10,670.40) | 355.68 | 291.45 | 195.62 / 515.74 / 693.58 | 🔴 -₹1,926.90 |
+| **FNO_OPTIONS** | NIFTY Bull Call 25850/26300 CE `DEBIT_SPREAD` | x1 (₹11,226.00) | 149.68 | 149.89 | 82.32 / 217.04 / 291.88 | 🟢 +₹15.75 |
+| **FNO_OPTIONS** | BANKNIFTY Bull Call 64200/65300 CE `DEBIT_SPREAD` | x1 (₹10,670.40) | 355.68 | 270.31 | 195.62 / 515.74 / 693.58 | 🔴 -₹2,561.10 |
 | **ARBITRAGE_PAIR** | HDFCBANK/ICICIBANK (Private Bank Pair) `SHORT_SPREAD` | x1 (₹32,193.01) | 52.94 | 52.43 | 53.89 / 52.94 / 51.78 | 🔴 -₹14,973.41 |
 
 ## Recent Closed Trades (30)
@@ -59,7 +59,7 @@
 | **INTRADAY_ORB** | TRENT (MIS 5x) `SHORT` x53 | 3215.00 → 3237.50 | `STOP_LOSS` | ₹71.48 | 🔴 -₹1,263.98 | 2026-12-11 12:30 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-15 17:32 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-16 09:09 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-15 15:54 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2026-12-15 15:15 IST]** [INTRADAY_ORB] CLOSED SBIN (MIS 5x) SHORT x114 (EOD_SQUARE_OFF_1515) | 1122.00 -> 1121.50 | Net: ₹-1.36
 - **[2026-12-15 15:15 IST]** [BTST] CLOSED SUNPHARMA (CNC) LONG x16 (BTST_NEXT_DAY_EXIT) | 1981.00 -> 2039.30 | Net: ₹+882.17
