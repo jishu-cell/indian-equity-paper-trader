@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-16 16:07 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25666.7 (-1.02%) | IndiaVIX 14.58 | USD/INR 92.08`
+- **Updated:** `2026-12-16 16:58 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25666.7 (-1.02%) | IndiaVIX 14.58 | USD/INR 92.08`
 - **Combined Portfolio:** `₹700,000.00` → **`₹655,350.93`** (🔴 **Net P&L:** `-₹44,649.07` / `-6.38%` | **Fees & MTF Int:** `₹3,636.32`)
 
 ## Live Green/Red P&L Ticker
@@ -57,7 +57,7 @@
 | **INTRADAY_ORB** | RELIANCE (MIS 5x) `SHORT` x129 | 1277.70 → 1281.90 | `EOD_SQUARE_OFF_1515` | ₹69.61 | 🔴 -₹611.41 | 2026-12-14 15:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-16 16:07 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-16 16:58 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-16 16:07 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-16 15:19 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-16 15:15 IST]** [INTRADAY_ORB] CLOSED ICICIBANK (MIS 5x) SHORT x109 (EOD_SQUARE_OFF_1515) | 1644.70 -> 1638.20 | Net: ₹+634.93
