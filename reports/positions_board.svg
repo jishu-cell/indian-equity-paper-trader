@@ -9,41 +9,41 @@
 <text x="20" y="78" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">SWING_1H_1D | HDFCBANK (CNC)</text>
 <text x="315" y="78" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x50</text>
 <text x="455" y="78" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">866.00</text>
-<text x="580" y="78" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">873.05</text>
-<text x="775" y="78" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹352.50</text>
+<text x="580" y="78" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">872.45</text>
+<text x="775" y="78" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹322.50</text>
 <text x="20" y="112" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">SWING_1H_1D | ICICIBANK (CNC)</text>
 <text x="315" y="112" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x26</text>
 <text x="455" y="112" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1656.20</text>
-<text x="580" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1644.30</text>
-<text x="775" y="112" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹309.40</text>
+<text x="580" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1642.40</text>
+<text x="775" y="112" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹358.80</text>
 <text x="20" y="146" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | ICICIBANK (MTF 2.5x)</text>
 <text x="315" y="146" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x23</text>
 <text x="455" y="146" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1656.20</text>
-<text x="580" y="146" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1644.30</text>
-<text x="775" y="146" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹273.70</text>
+<text x="580" y="146" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1642.40</text>
+<text x="775" y="146" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹317.40</text>
 <text x="20" y="180" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | HAL/BEL (Defence PSU Pair)</text>
 <text x="315" y="180" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG_SPREAD x1</text>
 <text x="455" y="180" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1286.47</text>
-<text x="580" y="180" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1293.89</text>
-<text x="775" y="180" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹12,164.51</text>
+<text x="580" y="180" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1290.83</text>
+<text x="775" y="180" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹12,126.61</text>
 <text x="20" y="214" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | HDFCBANK/ICICIBANK (Private Bank Pair)</text>
 <text x="315" y="214" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">SHORT_SPREAD x1</text>
 <text x="455" y="214" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">52.94</text>
-<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">53.10</text>
-<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹15,176.96</text>
+<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">53.12</text>
+<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹15,184.37</text>
 <text x="20" y="248" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">INTRADAY_ORB | RELIANCE (MIS 5x)</text>
 <text x="315" y="248" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">SHORT x67</text>
 <text x="455" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1260.00</text>
-<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1248.90</text>
-<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹743.70</text>
+<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1247.90</text>
+<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹810.70</text>
 <text x="20" y="282" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">INTRADAY_ORB | ICICIBANK (MIS 5x)</text>
 <text x="315" y="282" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">SHORT x109</text>
 <text x="455" y="282" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1644.70</text>
-<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1644.30</text>
-<text x="775" y="282" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹43.60</text>
+<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1642.40</text>
+<text x="775" y="282" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹250.70</text>
 <text x="20" y="316" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | AXISBANK (MTF 2.5x)</text>
 <text x="315" y="316" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x26</text>
 <text x="455" y="316" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1449.60</text>
-<text x="580" y="316" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1442.60</text>
-<text x="775" y="316" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹182.00</text>
+<text x="580" y="316" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1438.80</text>
+<text x="775" y="316" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹280.80</text>
 </svg>
