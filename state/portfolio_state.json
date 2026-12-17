@@ -5,30 +5,30 @@
   "duration_days": 15,
   "day_number": 12,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-17 13:34 IST",
-  "last_updated_ts": 1797494671,
+  "last_updated_ist": "2026-12-17 14:27 IST",
+  "last_updated_ts": 1797497842,
   "starting_capital": 700000.0,
-  "equity": 644363.52,
-  "cash_inr": 411525.05,
-  "margin_used_inr": 240065.75,
-  "realized_pnl_inr": -44363.06,
-  "unrealized_pnl_inr": -7227.28,
-  "total_fees_inr": 4046.14,
+  "equity": 644063.59,
+  "cash_inr": 405457.9,
+  "margin_used_inr": 241388.9,
+  "realized_pnl_inr": -49037.06,
+  "unrealized_pnl_inr": -2783.21,
+  "total_fees_inr": 4116.14,
   "peak_equity": 700000.0,
-  "max_drawdown_pct": 7.95,
+  "max_drawdown_pct": 7.99,
   "wins": 14,
-  "losses": 26,
-  "macro_regime": "NORMAL | NIFTY 25591.9 (-0.29%) | IndiaVIX 14.37 | USD/INR 92.27",
+  "losses": 27,
+  "macro_regime": "NORMAL | NIFTY 25648.05 (-0.07%) | IndiaVIX 14.16 | USD/INR 92.29",
   "shock_mode": false,
-  "india_vix": 14.37,
+  "india_vix": 14.16,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
-      "equity": 94166.94,
+      "equity": 94361.34,
       "cash_inr": 44099.86,
       "margin_used_inr": 49903.28,
       "realized_pnl_inr": -3751.61,
-      "unrealized_pnl_inr": 163.8,
+      "unrealized_pnl_inr": 358.2,
       "total_fees_inr": 2245.25,
       "peak_equity": 100245.26,
       "max_drawdown_pct": 6.31,
@@ -63,11 +63,11 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 100079.38,
+      "equity": 100253.58,
       "cash_inr": 13513.58,
       "margin_used_inr": 86361.2,
       "realized_pnl_inr": 0.0,
-      "unrealized_pnl_inr": 204.6,
+      "unrealized_pnl_inr": 378.8,
       "total_fees_inr": 125.22,
       "peak_equity": 101010.48,
       "max_drawdown_pct": 1.95,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 97755.74,
+      "equity": 97932.94,
       "cash_inr": 68089.66,
       "margin_used_inr": 30312.88,
       "realized_pnl_inr": -1188.3,
-      "unrealized_pnl_inr": -646.8,
+      "unrealized_pnl_inr": -469.6,
       "total_fees_inr": 409.16,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 3.05,
@@ -89,24 +89,24 @@
     },
     "FNO_OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 57936.25,
-      "cash_inr": 52081.0,
-      "margin_used_inr": 9693.75,
-      "realized_pnl_inr": -37700.25,
-      "unrealized_pnl_inr": -3838.5,
-      "total_fees_inr": 525.0,
+      "equity": 57030.75,
+      "cash_inr": 46013.85,
+      "margin_used_inr": 11016.9,
+      "realized_pnl_inr": -42374.25,
+      "unrealized_pnl_inr": 0.0,
+      "total_fees_inr": 595.0,
       "peak_equity": 114092.1,
-      "max_drawdown_pct": 49.28,
+      "max_drawdown_pct": 50.01,
       "wins": 0,
-      "losses": 7
+      "losses": 8
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 92821.16,
+      "equity": 92880.93,
       "cash_inr": 32136.9,
       "margin_used_inr": 63794.64,
       "realized_pnl_inr": -3515.2,
-      "unrealized_pnl_inr": -3110.38,
+      "unrealized_pnl_inr": -3050.61,
       "total_fees_inr": 553.26,
       "peak_equity": 108059.9,
       "max_drawdown_pct": 16.82,
@@ -124,7 +124,7 @@
       "initial_qty": 50,
       "remaining_qty": 50,
       "entry_price": 866.0,
-      "live_price": 872.9,
+      "live_price": 874.2,
       "initial_sl": 842.25,
       "sl_price": 842.25,
       "t1_price": 901.6,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 43300.0,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": 345.0,
+      "unrealized_pnl_inr": 410.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -149,7 +149,7 @@
       "initial_qty": 26,
       "remaining_qty": 26,
       "entry_price": 1656.2,
-      "live_price": 1650.8,
+      "live_price": 1655.0,
       "initial_sl": 1610.4,
       "sl_price": 1610.4,
       "t1_price": 1724.9,
@@ -158,7 +158,7 @@
       "margin_locked_inr": 43061.2,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -140.4,
+      "unrealized_pnl_inr": -31.2,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -174,7 +174,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1650.8,
+      "live_price": 1655.0,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -183,7 +183,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-17",
-      "unrealized_pnl_inr": -124.2,
+      "unrealized_pnl_inr": -27.6,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -203,12 +203,12 @@
       "qty_b": 37.3,
       "entry_price": 1286.47,
       "entry_b": 423.6,
-      "live_price": 1280.62,
+      "live_price": 1284.11,
       "sl_price": 1263.31,
       "t1_price": 1286.47,
       "t2_price": 1314.77,
       "margin_locked_inr": 31601.63,
-      "unrealized_pnl_inr": 12000.91,
+      "unrealized_pnl_inr": 12043.8,
       "opened_at_ist": "2026-12-14 12:25 IST",
       "opened_date_ist": "2026-12-14"
     },
@@ -225,12 +225,12 @@
       "qty_b": 9.68,
       "entry_price": 52.94,
       "entry_b": 1662.6,
-      "live_price": 52.88,
+      "live_price": 52.82,
       "sl_price": 53.89,
       "t1_price": 52.94,
       "t2_price": 51.78,
       "margin_locked_inr": 32193.01,
-      "unrealized_pnl_inr": -15111.29,
+      "unrealized_pnl_inr": -15094.41,
       "opened_at_ist": "2026-12-15 10:05 IST",
       "opened_date_ist": "2026-12-15"
     },
@@ -243,7 +243,7 @@
       "initial_qty": 26,
       "remaining_qty": 26,
       "entry_price": 1449.6,
-      "live_price": 1429.5,
+      "live_price": 1432.6,
       "initial_sl": 1404.8,
       "sl_price": 1404.8,
       "t1_price": 1516.8,
@@ -252,50 +252,12 @@
       "margin_locked_inr": 15075.84,
       "borrowed_inr": 22613.76,
       "last_interest_date": "2026-12-17",
-      "unrealized_pnl_inr": -522.6,
+      "unrealized_pnl_inr": -442.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
       "opened_at_ist": "2026-12-16 09:56 IST",
       "opened_date_ist": "2026-12-16"
-    },
-    {
-      "id": "OPT-0045",
-      "account": "FNO_OPTIONS",
-      "symbol": "NIFTY",
-      "instrument": "NIFTY Bear Put 25450/25000 PE",
-      "side": "DEBIT_SPREAD",
-      "lot_size": 75,
-      "legs": [
-        {
-          "side": "BUY",
-          "type": "PE",
-          "strike": 25450.0,
-          "expiry_ts": 1797913559
-        },
-        {
-          "side": "SELL",
-          "type": "PE",
-          "strike": 25000.0,
-          "expiry_ts": 1797913559
-        }
-      ],
-      "expiry_ts": 1797913559,
-      "initial_qty": 1,
-      "remaining_qty": 1,
-      "entry_price": 129.25,
-      "entry_spot": 25463.25,
-      "live_price": 78.07,
-      "live_spot": 25620.1,
-      "sl_price": 71.09,
-      "t1_price": 187.41,
-      "t2_price": 252.04,
-      "margin_locked_inr": 9693.75,
-      "unrealized_pnl_inr": -3838.5,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "opened_at_ist": "2026-12-17 09:55 IST",
-      "opened_date_ist": "2026-12-17"
     },
     {
       "id": "INT-0048",
@@ -306,7 +268,7 @@
       "initial_qty": 14,
       "remaining_qty": 14,
       "entry_price": 5457.5,
-      "live_price": 5426.0,
+      "live_price": 5430.5,
       "initial_sl": 5494.65,
       "sl_price": 5494.65,
       "t1_price": 5401.75,
@@ -315,7 +277,7 @@
       "margin_locked_inr": 15281.0,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-17",
-      "unrealized_pnl_inr": 441.0,
+      "unrealized_pnl_inr": 378.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "09:45 ORB Short + VWAP",
@@ -331,7 +293,7 @@
       "initial_qty": 198,
       "remaining_qty": 198,
       "entry_price": 874.3,
-      "live_price": 872.9,
+      "live_price": 874.2,
       "initial_sl": 868.8,
       "sl_price": 868.8,
       "t1_price": 882.5,
@@ -340,11 +302,49 @@
       "margin_locked_inr": 34622.28,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-17",
-      "unrealized_pnl_inr": -277.2,
+      "unrealized_pnl_inr": -19.8,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "09:45 ORB Long + VWAP",
       "opened_at_ist": "2026-12-17 12:33 IST",
+      "opened_date_ist": "2026-12-17"
+    },
+    {
+      "id": "OPT-0050",
+      "account": "FNO_OPTIONS",
+      "symbol": "BANKNIFTY",
+      "instrument": "BANKNIFTY Bull Call 63600/64700 CE",
+      "side": "DEBIT_SPREAD",
+      "lot_size": 30,
+      "legs": [
+        {
+          "side": "BUY",
+          "type": "CE",
+          "strike": 63600.0,
+          "expiry_ts": 1797929842
+        },
+        {
+          "side": "SELL",
+          "type": "CE",
+          "strike": 64700.0,
+          "expiry_ts": 1797929842
+        }
+      ],
+      "expiry_ts": 1797929842,
+      "initial_qty": 1,
+      "remaining_qty": 1,
+      "entry_price": 367.23,
+      "entry_spot": 63625.0,
+      "live_price": 367.23,
+      "live_spot": 63625.0,
+      "sl_price": 201.98,
+      "t1_price": 532.48,
+      "t2_price": 716.1,
+      "margin_locked_inr": 11016.9,
+      "unrealized_pnl_inr": 0.0,
+      "t1_hit": false,
+      "breakeven_armed": false,
+      "opened_at_ist": "2026-12-17 14:27 IST",
       "opened_date_ist": "2026-12-17"
     }
   ],
@@ -988,6 +988,22 @@
       "net_pnl_inr": -506.4,
       "opened_at_ist": "2026-12-17 10:47 IST",
       "closed_at_ist": "2026-12-17 12:15 IST"
+    },
+    {
+      "id": "OPT-0045",
+      "account": "FNO_OPTIONS",
+      "symbol": "NIFTY",
+      "instrument": "NIFTY Bear Put 25450/25000 PE",
+      "side": "DEBIT_SPREAD",
+      "qty": 1,
+      "entry_price": 129.25,
+      "exit_price": 66.93,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 35.0,
+      "gross_pnl_inr": -4674.0,
+      "net_pnl_inr": -4709.0,
+      "opened_at_ist": "2026-12-17 09:55 IST",
+      "closed_at_ist": "2026-12-17 14:00 IST"
     }
   ],
   "equity_history": [
@@ -1818,21 +1834,13 @@
     {
       "time_ist": "2026-12-17 13:34 IST",
       "equity": 644363.52
+    },
+    {
+      "time_ist": "2026-12-17 14:27 IST",
+      "equity": 644063.59
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-08 09:29 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
-    },
-    {
-      "time_ist": "2026-12-08 09:29 IST",
-      "message": "[ARBITRAGE_PAIR] OPENED HAL/BEL SHORT_SPREAD @ ratio 1352.51 | Margin ₹27,207"
-    },
-    {
-      "time_ist": "2026-12-08 10:41 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 8 missed 15m bars cleanly."
-    },
     {
       "time_ist": "2026-12-08 10:41 IST",
       "message": "[INTRADAY_ORB] OPENED LT LONG x50 @ 4179.00 | SL 4155.75 | T1 4213.85 | T2 4244.05 (09:45 ORB Long + VWAP)"
@@ -2300,6 +2308,18 @@
     {
       "time_ist": "2026-12-17 13:34 IST",
       "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-17 14:00 IST",
+      "message": "[FNO_OPTIONS] CLOSED NIFTY Bear Put 25450/25000 PE DEBIT_SPREAD x1 (STOP_LOSS) | 129.25 -> 66.93 | Net: ₹-4,709.00"
+    },
+    {
+      "time_ist": "2026-12-17 14:27 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-17 14:27 IST",
+      "message": "[FNO_OPTIONS] OPENED BANKNIFTY Bull Call 63600/64700 CE x1 lots @ ₹367.23 | Margin ₹11,017"
     }
   ]
 }
