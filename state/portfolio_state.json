@@ -5,20 +5,20 @@
   "duration_days": 15,
   "day_number": 12,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-17 15:58 IST",
-  "last_updated_ts": 1797503301,
+  "last_updated_ist": "2026-12-17 16:45 IST",
+  "last_updated_ts": 1797506107,
   "starting_capital": 700000.0,
-  "equity": 644233.89,
+  "equity": 644213.49,
   "cash_inr": 456140.56,
   "margin_used_inr": 191485.62,
   "realized_pnl_inr": -48142.86,
-  "unrealized_pnl_inr": -3392.29,
+  "unrealized_pnl_inr": -3412.69,
   "total_fees_inr": 4230.96,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 8.11,
   "wins": 16,
   "losses": 27,
-  "macro_regime": "NORMAL | NIFTY 25660.25 (-0.03%) | IndiaVIX 14.16 | USD/INR 92.29",
+  "macro_regime": "NORMAL | NIFTY 25660.25 (-0.03%) | IndiaVIX 14.16 | USD/INR 92.09",
   "shock_mode": false,
   "india_vix": 14.16,
   "accounts": {
@@ -89,11 +89,11 @@
     },
     "FNO_OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 56503.35,
+      "equity": 56482.95,
       "cash_inr": 46013.85,
       "margin_used_inr": 11016.9,
       "realized_pnl_inr": -42374.25,
-      "unrealized_pnl_inr": -527.4,
+      "unrealized_pnl_inr": -547.8,
       "total_fees_inr": 595.0,
       "peak_equity": 114092.1,
       "max_drawdown_pct": 50.93,
@@ -285,13 +285,13 @@
       "remaining_qty": 1,
       "entry_price": 367.23,
       "entry_spot": 63625.0,
-      "live_price": 349.65,
+      "live_price": 348.97,
       "live_spot": 63579.75,
       "sl_price": 201.98,
       "t1_price": 532.48,
       "t2_price": 716.1,
       "margin_locked_inr": 11016.9,
-      "unrealized_pnl_inr": -527.4,
+      "unrealized_pnl_inr": -547.8,
       "t1_hit": false,
       "breakeven_armed": false,
       "opened_at_ist": "2026-12-17 14:27 IST",
@@ -1828,6 +1828,10 @@
     {
       "time_ist": "2026-12-17 15:58 IST",
       "equity": 644233.89
+    },
+    {
+      "time_ist": "2026-12-17 16:45 IST",
+      "equity": 644213.49
     }
   ],
   "decision_logs": [
@@ -2308,7 +2312,7 @@
       "message": "OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly."
     },
     {
-      "time_ist": "2026-12-17 15:58 IST",
+      "time_ist": "2026-12-17 16:45 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
     }
   ]
