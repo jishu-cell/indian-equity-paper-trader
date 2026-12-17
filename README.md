@@ -1,6 +1,6 @@
 # Indian Share Market 15-Day Paper Portfolio (7 × ₹1,00,000 = ₹7,00,000)
 
-[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_11_of_15-0ea5e9?style=for-the-badge)](#)
+[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_12_of_15-0ea5e9?style=for-the-badge)](#)
 
 ![Live Portfolio Summary](./reports/portfolio_banner.svg)
 
@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-16 16:58 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25666.7 (-1.02%) | IndiaVIX 14.58 | USD/INR 92.08`
-- **Combined Portfolio:** `₹700,000.00` → **`₹655,350.93`** (🔴 **Net P&L:** `-₹44,649.07` / `-6.38%` | **Fees & MTF Int:** `₹3,636.32`)
+- **Updated:** `2026-12-17 09:08 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25666.7 (-0.90%) | IndiaVIX 14.58 | USD/INR 92.31`
+- **Combined Portfolio:** `₹700,000.00` → **`₹655,332.25`** (🔴 **Net P&L:** `-₹44,667.75` / `-6.38%` | **Fees & MTF Int:** `₹3,655.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹655,350.93 | Net P&L: -₹44,649.07 (-6.38%) | Cash: ₹478,805.51 | Margin: ₹180,468.72
+- TOTAL   | ₹655,332.25 | Net P&L: -₹44,667.75 (-6.38%) | Cash: ₹478,786.83 | Margin: ₹180,468.72
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,7 +23,7 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹101,604.05 | 🟢 **+₹1,604.05** (+1.60%) | ₹101,604.05 | ₹0.00 | 2W / 0L | 0.33% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹99,929.38 | 🔴 **-₹70.62** (-0.07%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 1.95% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹97,644.92 | 🔴 **-₹2,355.08** (-2.36%) | ₹68,108.34 | ₹30,312.88 | 0W / 1L | 3.03% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹97,626.24 | 🔴 **-₹2,373.76** (-2.37%) | ₹68,089.66 | ₹30,312.88 | 0W / 1L | 3.05% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹66,455.95 | 🔴 **-₹33,544.05** (-33.54%) | ₹66,455.95 | ₹0.00 | 0W / 6L | 41.75% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹92,729.94 | 🔴 **-₹7,270.06** (-7.27%) | ₹32,136.90 | ₹63,794.64 | 2W / 2L | 16.82% |
 
@@ -57,7 +57,7 @@
 | **INTRADAY_ORB** | RELIANCE (MIS 5x) `SHORT` x129 | 1277.70 → 1281.90 | `EOD_SQUARE_OFF_1515` | ₹69.61 | 🔴 -₹611.41 | 2026-12-14 15:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-16 16:58 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-17 09:08 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-16 16:07 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-16 15:19 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-16 15:15 IST]** [INTRADAY_ORB] CLOSED ICICIBANK (MIS 5x) SHORT x109 (EOD_SQUARE_OFF_1515) | 1644.70 -> 1638.20 | Net: ₹+634.93
