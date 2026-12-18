@@ -1,6 +1,6 @@
 # Indian Share Market 15-Day Paper Portfolio (7 × ₹1,00,000 = ₹7,00,000)
 
-[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_12_of_15-0ea5e9?style=for-the-badge)](#)
+[![Local Live 2s App](https://img.shields.io/badge/⚡_Local_Live_2s_App-22c55e?style=for-the-badge)](http://127.0.0.1:8768) [![Campaign](https://img.shields.io/badge/📅_Day_13_of_15-0ea5e9?style=for-the-badge)](#)
 
 ![Live Portfolio Summary](./reports/portfolio_banner.svg)
 
@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-17 16:45 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25660.25 (-0.03%) | IndiaVIX 14.16 | USD/INR 92.09`
-- **Combined Portfolio:** `₹700,000.00` → **`₹644,213.49`** (🔴 **Net P&L:** `-₹55,786.51` / `-7.97%` | **Fees & MTF Int:** `₹4,230.96`)
+- **Updated:** `2026-12-18 09:12 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25709.6 (+0.19%) | IndiaVIX 14.16 | USD/INR 92.18`
+- **Combined Portfolio:** `₹700,000.00` → **`₹643,727.41`** (🔴 **Net P&L:** `-₹56,272.59` / `-8.04%` | **Fees & MTF Int:** `₹4,249.64`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹644,213.49 | Net P&L: -₹55,786.51 (-7.97%) | Cash: ₹456,140.56 | Margin: ₹191,485.62
+- TOTAL   | ₹643,727.41 | Net P&L: -₹56,272.59 (-8.04%) | Cash: ₹456,121.88 | Margin: ₹191,485.62
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,8 +23,8 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹101,604.05 | 🟢 **+₹1,604.05** (+1.60%) | ₹101,604.05 | ₹0.00 | 2W / 0L | 0.33% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹100,535.58 | 🟢 **+₹535.58** (+0.54%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 1.95% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹97,961.04 | 🔴 **-₹2,038.96** (-2.04%) | ₹68,089.66 | ₹30,312.88 | 0W / 1L | 3.05% |
-| **FNO_OPTIONS** | ₹100,000.00 | ₹56,482.95 | 🔴 **-₹43,517.05** (-43.52%) | ₹46,013.85 | ₹11,016.90 | 0W / 8L | 50.93% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹97,942.36 | 🔴 **-₹2,057.64** (-2.06%) | ₹68,070.98 | ₹30,312.88 | 0W / 1L | 3.05% |
+| **FNO_OPTIONS** | ₹100,000.00 | ₹56,015.55 | 🔴 **-₹43,984.45** (-43.98%) | ₹46,013.85 | ₹11,016.90 | 0W / 8L | 50.93% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹92,847.35 | 🔴 **-₹7,152.65** (-7.15%) | ₹32,136.90 | ₹63,794.64 | 2W / 2L | 16.82% |
 
 ## Active Open Positions (7)
@@ -36,7 +36,7 @@
 | **ARBITRAGE_PAIR** | HAL/BEL (Defence PSU Pair) `LONG_SPREAD` | x1 (₹31,601.63) | 1286.47 | 1282.74 | 1263.31 / 1286.47 / 1314.77 | 🟢 +₹12,027.02 |
 | **ARBITRAGE_PAIR** | HDFCBANK/ICICIBANK (Private Bank Pair) `SHORT_SPREAD` | x1 (₹32,193.01) | 52.94 | 52.88 | 53.89 / 52.94 / 51.78 | 🔴 -₹15,111.21 |
 | **POSITIONAL_MTF** | AXISBANK (MTF 2.5x) `LONG` | x26 (₹15,075.84) | 1449.60 | 1429.70 | 1404.80 / 1516.80 / 1584.05 | 🔴 -₹517.40 |
-| **FNO_OPTIONS** | BANKNIFTY Bull Call 63600/64700 CE `DEBIT_SPREAD` | x1 (₹11,016.90) | 367.23 | 348.97 | 201.98 / 532.48 / 716.10 | 🔴 -₹547.80 |
+| **FNO_OPTIONS** | BANKNIFTY Bull Call 63600/64700 CE `DEBIT_SPREAD` | x1 (₹11,016.90) | 367.23 | 333.39 | 201.98 / 532.48 / 716.10 | 🔴 -₹1,015.20 |
 
 ## Recent Closed Trades (43)
 | Account | Instrument & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -58,7 +58,7 @@
 | **BTST** | SUNPHARMA (CNC) `LONG` x16 | 1981.00 → 2039.30 | `BTST_NEXT_DAY_EXIT` | ₹50.63 | 🟢 +₹882.17 | 2026-12-15 15:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-17 16:45 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-18 09:12 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-17 15:58 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-17 15:17 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-17 15:15 IST]** [INTRADAY_ORB] CLOSED HDFCBANK (MIS 5x) LONG x198 (EOD_SQUARE_OFF_1515) | 874.30 -> 876.20 | Net: ₹+304.15
