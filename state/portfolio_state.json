@@ -5,8 +5,8 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-21 16:04 IST",
-  "last_updated_ts": 1797849252,
+  "last_updated_ist": "2026-12-21 16:57 IST",
+  "last_updated_ts": 1797852457,
   "starting_capital": 700000.0,
   "equity": 637167.58,
   "cash_inr": 447880.82,
@@ -2018,6 +2018,10 @@
     {
       "time_ist": "2026-12-21 16:04 IST",
       "equity": 637167.58
+    },
+    {
+      "time_ist": "2026-12-21 16:57 IST",
+      "equity": 637167.58
     }
   ],
   "decision_logs": [
@@ -2498,7 +2502,7 @@
       "message": "OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly."
     },
     {
-      "time_ist": "2026-12-21 16:04 IST",
+      "time_ist": "2026-12-21 16:57 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
     }
   ]
