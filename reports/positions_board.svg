@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350">
-<rect width="920" height="350" rx="12" fill="#0b1120" stroke="#1e293b"/>
-<text x="20" y="28" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">ACTIVE OPEN POSITIONS (8)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 282">
+<rect width="920" height="282" rx="12" fill="#0b1120" stroke="#1e293b"/>
+<text x="20" y="28" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">ACTIVE OPEN POSITIONS (6)</text>
 <text x="20" y="50" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">ACCOUNT / INSTRUMENT</text>
 <text x="315" y="50" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">SIDE / QTY</text>
 <text x="455" y="50" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">ENTRY</text>
@@ -26,24 +26,14 @@
 <text x="455" y="180" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">52.94</text>
 <text x="580" y="180" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">53.56</text>
 <text x="775" y="180" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹15,316.58</text>
-<text x="20" y="214" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | AXISBANK (MTF 2.5x)</text>
-<text x="315" y="214" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x26</text>
-<text x="455" y="214" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1449.60</text>
-<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1405.40</text>
-<text x="775" y="214" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹1,149.20</text>
-<text x="20" y="248" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | BANKNIFTY Bull Call 63600/64700 CE</text>
-<text x="315" y="248" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
-<text x="455" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">367.23</text>
-<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">457.69</text>
-<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹2,713.80</text>
-<text x="20" y="282" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">BTST | TRENT (CNC)</text>
-<text x="315" y="282" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x15</text>
-<text x="455" y="282" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">3233.40</text>
-<text x="580" y="282" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">3195.90</text>
-<text x="775" y="282" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹562.50</text>
-<text x="20" y="316" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">FNO_OPTIONS | NIFTY Bull Call 25750/26150 CE</text>
-<text x="315" y="316" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">DEBIT_SPREAD x1</text>
-<text x="455" y="316" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">142.46</text>
-<text x="580" y="316" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">126.18</text>
-<text x="775" y="316" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹1,221.00</text>
+<text x="20" y="214" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | HDFCBANK (MTF 2.5x)</text>
+<text x="315" y="214" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x49</text>
+<text x="455" y="214" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">873.85</text>
+<text x="580" y="214" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">873.85</text>
+<text x="775" y="214" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">₹0.00</text>
+<text x="20" y="248" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | TCS/INFY (IT Largecap Pair)</text>
+<text x="315" y="248" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG_SPREAD x1</text>
+<text x="455" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">226.62</text>
+<text x="580" y="248" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">226.62</text>
+<text x="775" y="248" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">₹0.00</text>
 </svg>

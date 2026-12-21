@@ -3,24 +3,24 @@
   "start_date_ist": "2026-12-06",
   "end_date_ist": "2026-12-20",
   "duration_days": 15,
-  "day_number": 13,
-  "campaign_completed": false,
-  "last_updated_ist": "2026-12-18 16:31 IST",
-  "last_updated_ts": 1797591710,
+  "day_number": 15,
+  "campaign_completed": true,
+  "last_updated_ist": "2026-12-21 09:22 IST",
+  "last_updated_ts": 1797825151,
   "starting_capital": 700000.0,
-  "equity": 637005.92,
-  "cash_inr": 433924.51,
-  "margin_used_inr": 219069.49,
-  "realized_pnl_inr": -42237.7,
-  "unrealized_pnl_inr": -15988.08,
-  "total_fees_inr": 4768.3,
+  "equity": 621152.57,
+  "cash_inr": 447880.82,
+  "margin_used_inr": 189040.93,
+  "realized_pnl_inr": -57942.9,
+  "unrealized_pnl_inr": -15769.18,
+  "total_fees_inr": 5135.35,
   "peak_equity": 700000.0,
-  "max_drawdown_pct": 9.0,
+  "max_drawdown_pct": 11.26,
   "wins": 18,
-  "losses": 31,
-  "macro_regime": "LOW_VOL | NIFTY 25728.55 (+0.27%) | IndiaVIX 13.39 | USD/INR 92.31",
+  "losses": 35,
+  "macro_regime": "NORMAL | NIFTY 25643.65 (-0.33%) | IndiaVIX 13.93 | USD/INR 92.29",
   "shock_mode": false,
-  "india_vix": 13.39,
+  "india_vix": 13.93,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -50,16 +50,16 @@
     },
     "BTST": {
       "starting_capital": 100000.0,
-      "equity": 100971.22,
-      "cash_inr": 53032.72,
-      "margin_used_inr": 48501.0,
-      "realized_pnl_inr": 1792.3,
-      "unrealized_pnl_inr": -562.5,
-      "total_fees_inr": 258.58,
+      "equity": 100286.4,
+      "cash_inr": 100286.4,
+      "margin_used_inr": 0,
+      "realized_pnl_inr": 610.3,
+      "unrealized_pnl_inr": 0,
+      "total_fees_inr": 323.9,
       "peak_equity": 102169.72,
-      "max_drawdown_pct": 1.17,
+      "max_drawdown_pct": 1.84,
       "wins": 2,
-      "losses": 0
+      "losses": 1
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
@@ -76,38 +76,38 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 96776.96,
-      "cash_inr": 68070.98,
-      "margin_used_inr": 30312.88,
-      "realized_pnl_inr": -1188.3,
-      "unrealized_pnl_inr": -1606.9,
-      "total_fees_inr": 427.84,
+      "equity": 96588.69,
+      "cash_inr": 64681.89,
+      "margin_used_inr": 32364.5,
+      "realized_pnl_inr": -2353.1,
+      "unrealized_pnl_inr": -457.7,
+      "total_fees_inr": 600.51,
       "peak_equity": 100700.49,
-      "max_drawdown_pct": 3.9,
+      "max_drawdown_pct": 4.08,
       "wins": 0,
-      "losses": 1
+      "losses": 2
     },
     "FNO_OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 54553.95,
-      "cash_inr": 31359.75,
-      "margin_used_inr": 21701.4,
-      "realized_pnl_inr": -46238.85,
-      "unrealized_pnl_inr": 1492.8,
-      "total_fees_inr": 700.0,
+      "equity": 39632.75,
+      "cash_inr": 39632.75,
+      "margin_used_inr": 0,
+      "realized_pnl_inr": -59597.25,
+      "unrealized_pnl_inr": 0,
+      "total_fees_inr": 770.0,
       "peak_equity": 114092.1,
-      "max_drawdown_pct": 54.16,
+      "max_drawdown_pct": 65.26,
       "wins": 0,
-      "losses": 9
+      "losses": 11
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 93120.87,
-      "cash_inr": 76244.44,
-      "margin_used_inr": 32193.01,
+      "equity": 93061.81,
+      "cash_inr": 38063.16,
+      "margin_used_inr": 70315.23,
       "realized_pnl_inr": 9046.51,
       "unrealized_pnl_inr": -15316.58,
-      "total_fees_inr": 609.06,
+      "total_fees_inr": 668.12,
       "peak_equity": 108059.9,
       "max_drawdown_pct": 16.82,
       "wins": 3,
@@ -182,7 +182,7 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-18",
+      "last_interest_date": "2026-12-21",
       "unrealized_pnl_inr": -457.7,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -213,130 +213,51 @@
       "opened_date_ist": "2026-12-15"
     },
     {
-      "id": "POS-0041",
+      "id": "POS-0058",
       "account": "POSITIONAL_MTF",
-      "symbol": "AXISBANK",
-      "instrument": "AXISBANK (MTF 2.5x)",
+      "symbol": "HDFCBANK",
+      "instrument": "HDFCBANK (MTF 2.5x)",
       "side": "LONG",
-      "initial_qty": 26,
-      "remaining_qty": 26,
-      "entry_price": 1449.6,
-      "live_price": 1405.4,
-      "initial_sl": 1404.8,
-      "sl_price": 1404.8,
-      "t1_price": 1516.8,
-      "t2_price": 1584.05,
-      "atr_trail_dist": 44.81,
-      "margin_locked_inr": 15075.84,
-      "borrowed_inr": 22613.76,
-      "last_interest_date": "2026-12-18",
-      "unrealized_pnl_inr": -1149.2,
+      "initial_qty": 49,
+      "remaining_qty": 49,
+      "entry_price": 873.85,
+      "live_price": 873.85,
+      "initial_sl": 850.3,
+      "sl_price": 850.3,
+      "t1_price": 909.2,
+      "t2_price": 944.55,
+      "atr_trail_dist": 23.56,
+      "margin_locked_inr": 17127.46,
+      "borrowed_inr": 25691.19,
+      "last_interest_date": "2026-12-21",
+      "unrealized_pnl_inr": 0.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
-      "opened_at_ist": "2026-12-16 09:56 IST",
-      "opened_date_ist": "2026-12-16"
+      "opened_at_ist": "2026-12-21 09:22 IST",
+      "opened_date_ist": "2026-12-21"
     },
     {
-      "id": "OPT-0050",
-      "account": "FNO_OPTIONS",
-      "symbol": "BANKNIFTY",
-      "instrument": "BANKNIFTY Bull Call 63600/64700 CE",
-      "side": "DEBIT_SPREAD",
-      "lot_size": 30,
-      "legs": [
-        {
-          "side": "BUY",
-          "type": "CE",
-          "strike": 63600.0,
-          "expiry_ts": 1797929842
-        },
-        {
-          "side": "SELL",
-          "type": "CE",
-          "strike": 64700.0,
-          "expiry_ts": 1797929842
-        }
-      ],
-      "expiry_ts": 1797929842,
+      "id": "ARB-0059",
+      "account": "ARBITRAGE_PAIR",
+      "symbol": "TCS",
+      "pair_b": "INFY",
+      "instrument": "TCS/INFY (IT Largecap Pair)",
+      "side": "LONG_SPREAD",
       "initial_qty": 1,
       "remaining_qty": 1,
-      "entry_price": 367.23,
-      "entry_spot": 63625.0,
-      "live_price": 457.69,
-      "live_spot": 63909.6,
-      "sl_price": 201.98,
-      "t1_price": 532.48,
-      "t2_price": 716.1,
-      "margin_locked_inr": 11016.9,
-      "unrealized_pnl_inr": 2713.8,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "opened_at_ist": "2026-12-17 14:27 IST",
-      "opened_date_ist": "2026-12-17"
-    },
-    {
-      "id": "BTS-0056",
-      "account": "BTST",
-      "symbol": "TRENT",
-      "instrument": "TRENT (CNC)",
-      "side": "LONG",
-      "initial_qty": 15,
-      "remaining_qty": 15,
-      "entry_price": 3233.4,
-      "live_price": 3195.9,
-      "initial_sl": 3154.6,
-      "sl_price": 3154.6,
-      "t1_price": 3351.65,
-      "t2_price": 3391.05,
-      "atr_trail_dist": 87.57,
-      "margin_locked_inr": 48501.0,
-      "borrowed_inr": 0.0,
-      "last_interest_date": "2026-12-18",
-      "unrealized_pnl_inr": -562.5,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "reason": "BTST Closing Momentum",
-      "opened_at_ist": "2026-12-18 14:51 IST",
-      "opened_date_ist": "2026-12-18"
-    },
-    {
-      "id": "OPT-0057",
-      "account": "FNO_OPTIONS",
-      "symbol": "NIFTY",
-      "instrument": "NIFTY Bull Call 25750/26150 CE",
-      "side": "DEBIT_SPREAD",
-      "lot_size": 75,
-      "legs": [
-        {
-          "side": "BUY",
-          "type": "CE",
-          "strike": 25750.0,
-          "expiry_ts": 1798017715
-        },
-        {
-          "side": "SELL",
-          "type": "CE",
-          "strike": 26150.0,
-          "expiry_ts": 1798017715
-        }
-      ],
-      "expiry_ts": 1798017715,
-      "initial_qty": 1,
-      "remaining_qty": 1,
-      "entry_price": 142.46,
-      "entry_spot": 25772.45,
-      "live_price": 126.18,
-      "live_spot": 25728.55,
-      "sl_price": 78.35,
-      "t1_price": 206.57,
-      "t2_price": 277.8,
-      "margin_locked_inr": 10684.5,
-      "unrealized_pnl_inr": -1221.0,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "opened_at_ist": "2026-12-18 14:51 IST",
-      "opened_date_ist": "2026-12-18"
+      "qty_a": 7.59,
+      "qty_b": 17.21,
+      "entry_price": 226.62,
+      "entry_b": 1107.6,
+      "live_price": 226.62,
+      "sl_price": 222.54,
+      "t1_price": 226.62,
+      "t2_price": 231.61,
+      "margin_locked_inr": 38122.22,
+      "unrealized_pnl_inr": 0.0,
+      "opened_at_ist": "2026-12-21 09:22 IST",
+      "opened_date_ist": "2026-12-21"
     }
   ],
   "closed_trades": [
@@ -1123,6 +1044,70 @@
       "net_pnl_inr": 12505.91,
       "opened_at_ist": "2026-12-14 12:25 IST",
       "closed_at_ist": "2026-12-18 15:30 IST"
+    },
+    {
+      "id": "POS-0041",
+      "account": "POSITIONAL_MTF",
+      "symbol": "AXISBANK",
+      "instrument": "AXISBANK (MTF 2.5x)",
+      "side": "LONG",
+      "qty": 26,
+      "entry_price": 1449.6,
+      "exit_price": 1404.8,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 54.52,
+      "gross_pnl_inr": -1164.8,
+      "net_pnl_inr": -1219.32,
+      "opened_at_ist": "2026-12-16 09:56 IST",
+      "closed_at_ist": "2026-12-21 09:15 IST"
+    },
+    {
+      "id": "OPT-0050",
+      "account": "FNO_OPTIONS",
+      "symbol": "BANKNIFTY",
+      "instrument": "BANKNIFTY Bull Call 63600/64700 CE",
+      "side": "DEBIT_SPREAD",
+      "qty": 1,
+      "entry_price": 367.23,
+      "exit_price": 120.25,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 35.0,
+      "gross_pnl_inr": -7409.4,
+      "net_pnl_inr": -7444.4,
+      "opened_at_ist": "2026-12-17 14:27 IST",
+      "closed_at_ist": "2026-12-21 09:15 IST"
+    },
+    {
+      "id": "BTS-0056",
+      "account": "BTST",
+      "symbol": "TRENT",
+      "instrument": "TRENT (CNC)",
+      "side": "LONG",
+      "qty": 15,
+      "entry_price": 3233.4,
+      "exit_price": 3154.6,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 65.32,
+      "gross_pnl_inr": -1182.0,
+      "net_pnl_inr": -1247.32,
+      "opened_at_ist": "2026-12-18 14:51 IST",
+      "closed_at_ist": "2026-12-21 09:15 IST"
+    },
+    {
+      "id": "OPT-0057",
+      "account": "FNO_OPTIONS",
+      "symbol": "NIFTY",
+      "instrument": "NIFTY Bull Call 25750/26150 CE",
+      "side": "DEBIT_SPREAD",
+      "qty": 1,
+      "entry_price": 142.46,
+      "exit_price": 63.14,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 35.0,
+      "gross_pnl_inr": -5949.0,
+      "net_pnl_inr": -5984.0,
+      "opened_at_ist": "2026-12-18 14:51 IST",
+      "closed_at_ist": "2026-12-21 09:15 IST"
     }
   ],
   "equity_history": [
@@ -2005,37 +1990,13 @@
     {
       "time_ist": "2026-12-18 16:31 IST",
       "equity": 637005.92
+    },
+    {
+      "time_ist": "2026-12-21 09:22 IST",
+      "equity": 621152.57
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-10 12:15 IST",
-      "message": "[INTRADAY_ORB] TATASTEEL SHORT armed Breakeven SL @ 162.70"
-    },
-    {
-      "time_ist": "2026-12-10 13:15 IST",
-      "message": "[INTRADAY_ORB] CLOSED RELIANCE (MIS 5x) SHORT x68 (TARGET_1_PARTIAL) | 1311.20 -> 1298.45 | Net: ₹+820.51"
-    },
-    {
-      "time_ist": "2026-12-10 13:45 IST",
-      "message": "[INTRADAY_ORB] CLOSED RELIANCE (MIS 5x) SHORT x68 (TARGET_2) | 1311.20 -> 1287.40 | Net: ₹+1,572.14"
-    },
-    {
-      "time_ist": "2026-12-10 14:00 IST",
-      "message": "[FNO_OPTIONS] CLOSED NIFTY Bull Call 25800/26250 CE DEBIT_SPREAD x1 (STOP_LOSS) | 145.63 -> 79.00 | Net: ₹-5,032.25"
-    },
-    {
-      "time_ist": "2026-12-10 14:00 IST",
-      "message": "[FNO_OPTIONS] CLOSED BANKNIFTY Bull Call 64100/65200 CE DEBIT_SPREAD x1 (STOP_LOSS) | 384.23 -> 191.58 | Net: ₹-5,814.50"
-    },
-    {
-      "time_ist": "2026-12-10 14:26 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 13 missed 15m bars cleanly."
-    },
-    {
-      "time_ist": "2026-12-10 15:15 IST",
-      "message": "[INTRADAY_ORB] CLOSED TATASTEEL (MIS 5x) SHORT x1275 (EOD_SQUARE_OFF_1515) | 162.70 -> 162.05 | Net: ₹+746.77"
-    },
     {
       "time_ist": "2026-12-10 16:17 IST",
       "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
@@ -2487,6 +2448,34 @@
     {
       "time_ist": "2026-12-18 16:31 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-21 09:15 IST",
+      "message": "[POSITIONAL_MTF] CLOSED AXISBANK (MTF 2.5x) LONG x26 (STOP_LOSS) | 1449.60 -> 1404.80 | Net: ₹-1,219.32"
+    },
+    {
+      "time_ist": "2026-12-21 09:15 IST",
+      "message": "[FNO_OPTIONS] CLOSED BANKNIFTY Bull Call 63600/64700 CE DEBIT_SPREAD x1 (STOP_LOSS) | 367.23 -> 120.25 | Net: ₹-7,444.40"
+    },
+    {
+      "time_ist": "2026-12-21 09:15 IST",
+      "message": "[BTST] CLOSED TRENT (CNC) LONG x15 (STOP_LOSS) | 3233.40 -> 3154.60 | Net: ₹-1,247.32"
+    },
+    {
+      "time_ist": "2026-12-21 09:15 IST",
+      "message": "[FNO_OPTIONS] CLOSED NIFTY Bull Call 25750/26150 CE DEBIT_SPREAD x1 (STOP_LOSS) | 142.46 -> 63.14 | Net: ₹-5,984.00"
+    },
+    {
+      "time_ist": "2026-12-21 09:22 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-21 09:22 IST",
+      "message": "[POSITIONAL_MTF] OPENED HDFCBANK LONG x49 @ 873.85 | SL 850.30 | T1 909.20 | T2 944.55 (MTF 2.5x Stage Leader)"
+    },
+    {
+      "time_ist": "2026-12-21 09:22 IST",
+      "message": "[ARBITRAGE_PAIR] OPENED TCS/INFY LONG_SPREAD @ ratio 226.62 | Margin ₹38,122"
     }
   ]
 }
