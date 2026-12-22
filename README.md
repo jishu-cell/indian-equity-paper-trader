@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 16:57 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25562.55 (-0.65%) | IndiaVIX 13.62 | USD/INR 92.36`
-- **Combined Portfolio:** `₹700,000.00` → **`₹637,167.58`** (🔴 **Net P&L:** `-₹62,832.42` / `-8.98%` | **Fees & MTF Int:** `₹5,135.35`)
+- **Updated:** `2026-12-22 09:17 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25576.25 (+0.05%) | IndiaVIX 13.56 | USD/INR 92.51`
+- **Combined Portfolio:** `₹700,000.00` → **`₹637,147.63`** (🔴 **Net P&L:** `-₹62,852.37` / `-8.98%` | **Fees & MTF Int:** `₹5,155.30`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹637,167.58 | Net P&L: -₹62,832.42 (-8.98%) | Cash: ₹447,880.82 | Margin: ₹189,040.93
+- TOTAL   | ₹637,147.63 | Net P&L: -₹62,852.37 (-8.98%) | Cash: ₹447,860.87 | Margin: ₹189,040.93
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,7 +23,7 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,286.40 | 🟢 **+₹286.40** (+0.29%) | ₹100,286.40 | ₹0.00 | 2W / 1L | 1.84% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹99,170.48 | 🔴 **-₹829.52** (-0.83%) | ₹13,513.58 | ₹86,361.20 | 0W / 0L | 1.95% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹96,050.39 | 🔴 **-₹3,949.61** (-3.95%) | ₹64,681.89 | ₹32,364.50 | 0W / 2L | 4.62% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹96,030.44 | 🔴 **-₹3,969.56** (-3.97%) | ₹64,661.94 | ₹32,364.50 | 0W / 2L | 4.64% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹39,632.75 | 🔴 **-₹60,367.25** (-60.37%) | ₹39,632.75 | ₹0.00 | 0W / 11L | 65.26% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹110,324.52 | 🟢 **+₹10,324.52** (+10.32%) | ₹38,063.16 | ₹70,315.23 | 3W / 2L | 16.82% |
 
@@ -57,6 +57,7 @@
 | **FNO_OPTIONS** | BANKNIFTY Bear Put 63100/62000 PE `DEBIT_SPREAD` x1 | 337.66 → 185.12 | `STOP_LOSS` | ₹35.00 | 🔴 -₹4,611.20 | 2026-12-17 12:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-22 09:17 IST]** OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly.
 - **[2026-12-21 16:57 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-21 16:04 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
 - **[2026-12-21 15:08 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
@@ -68,4 +69,3 @@
 - **[2026-12-21 09:22 IST]** OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly.
 - **[2026-12-21 09:15 IST]** [FNO_OPTIONS] CLOSED NIFTY Bull Call 25750/26150 CE DEBIT_SPREAD x1 (STOP_LOSS) | 142.46 -> 63.14 | Net: ₹-5,984.00
 - **[2026-12-21 09:15 IST]** [BTST] CLOSED TRENT (CNC) LONG x15 (STOP_LOSS) | 3233.40 -> 3154.60 | Net: ₹-1,247.32
-- **[2026-12-21 09:15 IST]** [FNO_OPTIONS] CLOSED BANKNIFTY Bull Call 63600/64700 CE DEBIT_SPREAD x1 (STOP_LOSS) | 367.23 -> 120.25 | Net: ₹-7,444.40

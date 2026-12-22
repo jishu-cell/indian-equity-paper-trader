@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-21 16:57 IST",
-  "last_updated_ts": 1797852457,
+  "last_updated_ist": "2026-12-22 09:17 IST",
+  "last_updated_ts": 1797911254,
   "starting_capital": 700000.0,
-  "equity": 637167.58,
-  "cash_inr": 447880.82,
+  "equity": 637147.63,
+  "cash_inr": 447860.87,
   "margin_used_inr": 189040.93,
   "realized_pnl_inr": -57942.9,
   "unrealized_pnl_inr": 245.83,
-  "total_fees_inr": 5135.35,
+  "total_fees_inr": 5155.3,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 35,
-  "macro_regime": "NORMAL | NIFTY 25562.55 (-0.65%) | IndiaVIX 13.62 | USD/INR 92.36",
+  "macro_regime": "NORMAL | NIFTY 25576.25 (+0.05%) | IndiaVIX 13.56 | USD/INR 92.51",
   "shock_mode": false,
-  "india_vix": 13.62,
+  "india_vix": 13.56,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,14 +76,14 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 96050.39,
-      "cash_inr": 64681.89,
+      "equity": 96030.44,
+      "cash_inr": 64661.94,
       "margin_used_inr": 32364.5,
       "realized_pnl_inr": -2353.1,
       "unrealized_pnl_inr": -996.0,
-      "total_fees_inr": 600.51,
+      "total_fees_inr": 620.46,
       "peak_equity": 100700.49,
-      "max_drawdown_pct": 4.62,
+      "max_drawdown_pct": 4.64,
       "wins": 0,
       "losses": 2
     },
@@ -182,7 +182,7 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-21",
+      "last_interest_date": "2026-12-22",
       "unrealized_pnl_inr": -731.4,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -229,7 +229,7 @@
       "atr_trail_dist": 23.56,
       "margin_locked_inr": 17127.46,
       "borrowed_inr": 25691.19,
-      "last_interest_date": "2026-12-21",
+      "last_interest_date": "2026-12-22",
       "unrealized_pnl_inr": -264.6,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -2022,13 +2022,13 @@
     {
       "time_ist": "2026-12-21 16:57 IST",
       "equity": 637167.58
+    },
+    {
+      "time_ist": "2026-12-22 09:17 IST",
+      "equity": 637147.63
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-11 14:00 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 11 missed 15m bars cleanly."
-    },
     {
       "time_ist": "2026-12-11 14:00 IST",
       "message": "[INTRADAY_ORB] OPENED HDFCBANK LONG x206 @ 867.40 | SL 862.15 | T1 875.30 | T2 882.10 (09:45 ORB Long + VWAP)"
@@ -2504,6 +2504,10 @@
     {
       "time_ist": "2026-12-21 16:57 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-22 09:17 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly."
     }
   ]
 }
