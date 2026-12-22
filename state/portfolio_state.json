@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-22 14:09 IST",
-  "last_updated_ts": 1797928750,
+  "last_updated_ist": "2026-12-22 15:01 IST",
+  "last_updated_ts": 1797931917,
   "starting_capital": 700000.0,
-  "equity": 636828.03,
+  "equity": 637208.43,
   "cash_inr": 447860.87,
   "margin_used_inr": 189040.93,
   "realized_pnl_inr": -57942.9,
-  "unrealized_pnl_inr": -73.77,
+  "unrealized_pnl_inr": 306.63,
   "total_fees_inr": 5155.3,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 35,
-  "macro_regime": "LOW_VOL | NIFTY 25386.5 (-0.69%) | IndiaVIX 13.42 | USD/INR 92.69",
+  "macro_regime": "LOW_VOL | NIFTY 25411.05 (-0.59%) | IndiaVIX 13.36 | USD/INR 92.75",
   "shock_mode": false,
-  "india_vix": 13.42,
+  "india_vix": 13.36,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -63,11 +63,11 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 98918.18,
+      "equity": 99128.08,
       "cash_inr": 13513.58,
       "margin_used_inr": 86361.2,
       "realized_pnl_inr": 0.0,
-      "unrealized_pnl_inr": -956.6,
+      "unrealized_pnl_inr": -746.7,
       "total_fees_inr": 125.22,
       "peak_equity": 101010.48,
       "max_drawdown_pct": 2.4,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95782.69,
+      "equity": 95982.44,
       "cash_inr": 64661.94,
       "margin_used_inr": 32364.5,
       "realized_pnl_inr": -2353.1,
-      "unrealized_pnl_inr": -1243.75,
+      "unrealized_pnl_inr": -1044.0,
       "total_fees_inr": 620.46,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.18,
@@ -102,11 +102,11 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 110504.97,
+      "equity": 110475.72,
       "cash_inr": 38063.16,
       "margin_used_inr": 70315.23,
       "realized_pnl_inr": 9046.51,
-      "unrealized_pnl_inr": 2126.58,
+      "unrealized_pnl_inr": 2097.33,
       "total_fees_inr": 668.12,
       "peak_equity": 110504.97,
       "max_drawdown_pct": 16.82,
@@ -124,7 +124,7 @@
       "initial_qty": 50,
       "remaining_qty": 50,
       "entry_price": 866.0,
-      "live_price": 863.3,
+      "live_price": 866.25,
       "initial_sl": 842.25,
       "sl_price": 842.25,
       "t1_price": 901.6,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 43300.0,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -135.0,
+      "unrealized_pnl_inr": 12.5,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -149,7 +149,7 @@
       "initial_qty": 26,
       "remaining_qty": 26,
       "entry_price": 1656.2,
-      "live_price": 1624.6,
+      "live_price": 1627.0,
       "initial_sl": 1610.4,
       "sl_price": 1610.4,
       "t1_price": 1724.9,
@@ -158,7 +158,7 @@
       "margin_locked_inr": 43061.2,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -821.6,
+      "unrealized_pnl_inr": -759.2,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -174,7 +174,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1624.6,
+      "live_price": 1627.0,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -183,7 +183,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-22",
-      "unrealized_pnl_inr": -726.8,
+      "unrealized_pnl_inr": -671.6,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -203,12 +203,12 @@
       "qty_b": 9.68,
       "entry_price": 52.94,
       "entry_b": 1662.6,
-      "live_price": 53.14,
+      "live_price": 53.24,
       "sl_price": 53.89,
       "t1_price": 52.94,
       "t2_price": 51.78,
       "margin_locked_inr": 32193.01,
-      "unrealized_pnl_inr": -15189.32,
+      "unrealized_pnl_inr": -15220.05,
       "opened_at_ist": "2026-12-15 10:05 IST",
       "opened_date_ist": "2026-12-15"
     },
@@ -221,7 +221,7 @@
       "initial_qty": 49,
       "remaining_qty": 49,
       "entry_price": 873.85,
-      "live_price": 863.3,
+      "live_price": 866.25,
       "initial_sl": 850.3,
       "sl_price": 850.3,
       "t1_price": 909.2,
@@ -230,7 +230,7 @@
       "margin_locked_inr": 17127.46,
       "borrowed_inr": 25691.19,
       "last_interest_date": "2026-12-22",
-      "unrealized_pnl_inr": -516.95,
+      "unrealized_pnl_inr": -372.4,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -250,12 +250,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 226.44,
+      "live_price": 226.46,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17315.9,
+      "unrealized_pnl_inr": 17317.38,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -2046,13 +2046,13 @@
     {
       "time_ist": "2026-12-22 14:09 IST",
       "equity": 636828.03
+    },
+    {
+      "time_ist": "2026-12-22 15:01 IST",
+      "equity": 637208.43
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-11 15:15 IST",
-      "message": "[INTRADAY_ORB] CLOSED ICICIBANK (MIS 5x) LONG x107 (EOD_SQUARE_OFF_1515) | 1672.00 -> 1677.20 | Net: ₹+482.56"
-    },
     {
       "time_ist": "2026-12-11 15:30 IST",
       "message": "[ARBITRAGE_PAIR] CLOSED TCS/INFY (IT Largecap Pair) LONG_SPREAD x1 (PAIR_TARGET) | 215.06 -> 219.82 | Net: ₹+13,089.67"
@@ -2528,6 +2528,10 @@
     {
       "time_ist": "2026-12-22 14:09 IST",
       "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-22 15:01 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
     }
   ]
 }
