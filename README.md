@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-23 15:59 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25526.0 (-0.14%) | IndiaVIX 13.07 | USD/INR 92.84`
+- **Updated:** `2026-12-23 16:47 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25526.0 (-0.14%) | IndiaVIX 13.07 | USD/INR 92.84`
 - **Combined Portfolio:** `₹700,000.00` → **`₹636,727.90`** (🔴 **Net P&L:** `-₹63,272.10` / `-9.04%` | **Fees & MTF Int:** `₹5,235.12`)
 
 ## Live Green/Red P&L Ticker
@@ -56,7 +56,7 @@
 | **INTRADAY_ORB** | TATASTEEL (MIS 5x) `SHORT` x497 | 161.32 → 162.25 | `STOP_LOSS` | ₹44.19 | 🔴 -₹506.40 | 2026-12-17 12:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-23 15:59 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-23 16:47 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-23 15:59 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
 - **[2026-12-23 15:02 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2026-12-23 14:09 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
