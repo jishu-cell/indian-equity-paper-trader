@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-22 16:45 IST",
-  "last_updated_ts": 1797938125,
+  "last_updated_ist": "2026-12-23 09:17 IST",
+  "last_updated_ts": 1797997656,
   "starting_capital": 700000.0,
-  "equity": 636679.91,
-  "cash_inr": 447860.87,
-  "margin_used_inr": 189040.93,
-  "realized_pnl_inr": -57942.9,
-  "unrealized_pnl_inr": -221.89,
-  "total_fees_inr": 5155.3,
+  "equity": 636350.49,
+  "cash_inr": 489651.45,
+  "margin_used_inr": 145979.73,
+  "realized_pnl_inr": -59133.7,
+  "unrealized_pnl_inr": 719.31,
+  "total_fees_inr": 5235.12,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
-  "losses": 35,
-  "macro_regime": "LOW_VOL | NIFTY 25465.2 (-0.38%) | IndiaVIX 13.38 | USD/INR 92.79",
+  "losses": 36,
+  "macro_regime": "LOW_VOL | NIFTY 25421.1 (-0.55%) | IndiaVIX 13.45 | USD/INR 92.99",
   "shock_mode": false,
-  "india_vix": 13.38,
+  "india_vix": 13.45,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -63,25 +63,25 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 98868.58,
-      "cash_inr": 13513.58,
-      "margin_used_inr": 86361.2,
-      "realized_pnl_inr": 0.0,
-      "unrealized_pnl_inr": -1006.2,
-      "total_fees_inr": 125.22,
+      "equity": 98559.11,
+      "cash_inr": 55324.11,
+      "margin_used_inr": 43300.0,
+      "realized_pnl_inr": -1190.8,
+      "unrealized_pnl_inr": -65.0,
+      "total_fees_inr": 185.09,
       "peak_equity": 101010.48,
-      "max_drawdown_pct": 2.4,
+      "max_drawdown_pct": 2.43,
       "wins": 0,
-      "losses": 0
+      "losses": 1
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95745.49,
-      "cash_inr": 64661.94,
+      "equity": 95725.54,
+      "cash_inr": 64641.99,
       "margin_used_inr": 32364.5,
       "realized_pnl_inr": -2353.1,
       "unrealized_pnl_inr": -1280.95,
-      "total_fees_inr": 620.46,
+      "total_fees_inr": 640.41,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.18,
       "wins": 0,
@@ -141,31 +141,6 @@
       "opened_date_ist": "2026-12-07"
     },
     {
-      "id": "SWI-0002",
-      "account": "SWING_1H_1D",
-      "symbol": "ICICIBANK",
-      "instrument": "ICICIBANK (CNC)",
-      "side": "LONG",
-      "initial_qty": 26,
-      "remaining_qty": 26,
-      "entry_price": 1656.2,
-      "live_price": 1620.0,
-      "initial_sl": 1610.4,
-      "sl_price": 1610.4,
-      "t1_price": 1724.9,
-      "t2_price": 1784.45,
-      "atr_trail_dist": 47.63,
-      "margin_locked_inr": 43061.2,
-      "borrowed_inr": 0.0,
-      "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -941.2,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "reason": "1H+1D EMA20 Trend Swing",
-      "opened_at_ist": "2026-12-07 09:21 IST",
-      "opened_date_ist": "2026-12-07"
-    },
-    {
       "id": "POS-0003",
       "account": "POSITIONAL_MTF",
       "symbol": "ICICIBANK",
@@ -182,7 +157,7 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-22",
+      "last_interest_date": "2026-12-23",
       "unrealized_pnl_inr": -832.6,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -229,7 +204,7 @@
       "atr_trail_dist": 23.56,
       "margin_locked_inr": 17127.46,
       "borrowed_inr": 25691.19,
-      "last_interest_date": "2026-12-22",
+      "last_interest_date": "2026-12-23",
       "unrealized_pnl_inr": -448.35,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -1108,6 +1083,22 @@
       "net_pnl_inr": -5984.0,
       "opened_at_ist": "2026-12-18 14:51 IST",
       "closed_at_ist": "2026-12-21 09:15 IST"
+    },
+    {
+      "id": "SWI-0002",
+      "account": "SWING_1H_1D",
+      "symbol": "ICICIBANK",
+      "instrument": "ICICIBANK (CNC)",
+      "side": "LONG",
+      "qty": 26,
+      "entry_price": 1656.2,
+      "exit_price": 1610.4,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 59.87,
+      "gross_pnl_inr": -1190.8,
+      "net_pnl_inr": -1250.67,
+      "opened_at_ist": "2026-12-07 09:21 IST",
+      "closed_at_ist": "2026-12-23 09:15 IST"
     }
   ],
   "equity_history": [
@@ -2058,17 +2049,13 @@
     {
       "time_ist": "2026-12-22 16:45 IST",
       "equity": 636679.91
+    },
+    {
+      "time_ist": "2026-12-23 09:17 IST",
+      "equity": 636350.49
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-11 17:23 IST",
-      "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
-    },
-    {
-      "time_ist": "2026-12-14 10:19 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 9 missed 15m bars cleanly."
-    },
     {
       "time_ist": "2026-12-14 11:45 IST",
       "message": "[FNO_OPTIONS] CLOSED BANKNIFTY Bull Call 64300/65400 CE DEBIT_SPREAD x1 (STOP_LOSS) | 377.04 -> 187.95 | Net: ₹-5,707.70"
@@ -2540,6 +2527,14 @@
     {
       "time_ist": "2026-12-22 16:45 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-23 09:15 IST",
+      "message": "[SWING_1H_1D] CLOSED ICICIBANK (CNC) LONG x26 (STOP_LOSS) | 1656.20 -> 1610.40 | Net: ₹-1,250.67"
+    },
+    {
+      "time_ist": "2026-12-23 09:17 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly."
     }
   ]
 }
