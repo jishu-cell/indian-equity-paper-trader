@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-23 16:47 IST",
-  "last_updated_ts": 1798024656,
+  "last_updated_ist": "2026-12-24 09:17 IST",
+  "last_updated_ts": 1798084076,
   "starting_capital": 700000.0,
-  "equity": 636727.9,
-  "cash_inr": 489651.45,
+  "equity": 636707.95,
+  "cash_inr": 489631.5,
   "margin_used_inr": 145979.73,
   "realized_pnl_inr": -59133.7,
   "unrealized_pnl_inr": 1096.72,
-  "total_fees_inr": 5235.12,
+  "total_fees_inr": 5255.07,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 36,
-  "macro_regime": "LOW_VOL | NIFTY 25526.0 (-0.14%) | IndiaVIX 13.07 | USD/INR 92.84",
+  "macro_regime": "LOW_VOL | NIFTY 25477.2 (-0.19%) | IndiaVIX 13.14 | USD/INR 92.73",
   "shock_mode": false,
-  "india_vix": 13.07,
+  "india_vix": 13.14,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,12 +76,12 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 96018.54,
-      "cash_inr": 64641.99,
+      "equity": 95998.59,
+      "cash_inr": 64622.04,
       "margin_used_inr": 32364.5,
       "realized_pnl_inr": -2353.1,
       "unrealized_pnl_inr": -987.95,
-      "total_fees_inr": 640.41,
+      "total_fees_inr": 660.36,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
       "wins": 0,
@@ -157,7 +157,7 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-23",
+      "last_interest_date": "2026-12-24",
       "unrealized_pnl_inr": -554.3,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -204,7 +204,7 @@
       "atr_trail_dist": 23.56,
       "margin_locked_inr": 17127.46,
       "borrowed_inr": 25691.19,
-      "last_interest_date": "2026-12-23",
+      "last_interest_date": "2026-12-24",
       "unrealized_pnl_inr": -433.65,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -2085,13 +2085,13 @@
     {
       "time_ist": "2026-12-23 16:47 IST",
       "equity": 636727.9
+    },
+    {
+      "time_ist": "2026-12-24 09:17 IST",
+      "equity": 636707.95
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-14 15:07 IST",
-      "message": "[FNO_OPTIONS] OPENED NIFTY Bull Call 25850/26300 CE x1 lots @ ₹149.68 | Margin ₹11,226"
-    },
     {
       "time_ist": "2026-12-14 15:07 IST",
       "message": "[FNO_OPTIONS] OPENED BANKNIFTY Bull Call 64200/65300 CE x1 lots @ ₹355.68 | Margin ₹10,670"
@@ -2567,6 +2567,10 @@
     {
       "time_ist": "2026-12-23 16:47 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-24 09:17 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly."
     }
   ]
 }
