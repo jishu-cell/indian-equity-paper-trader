@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-24 16:56 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25280.4 (-0.96%) | IndiaVIX 12.65 | USD/INR 92.92`
-- **Combined Portfolio:** `₹700,000.00` → **`₹636,416.35`** (🔴 **Net P&L:** `-₹63,583.65` / `-9.08%` | **Fees & MTF Int:** `₹5,255.07`)
+- **Updated:** `2026-12-25 09:18 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25280.4 (-0.96%) | IndiaVIX 12.65 | USD/INR 92.93`
+- **Combined Portfolio:** `₹700,000.00` → **`₹636,396.40`** (🔴 **Net P&L:** `-₹63,603.60` / `-9.09%` | **Fees & MTF Int:** `₹5,275.02`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹636,416.35 | Net P&L: -₹63,583.65 (-9.08%) | Cash: ₹489,631.50 | Margin: ₹145,979.73
+- TOTAL   | ₹636,396.40 | Net P&L: -₹63,603.60 (-9.09%) | Cash: ₹489,611.55 | Margin: ₹145,979.73
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,7 +23,7 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,286.40 | 🟢 **+₹286.40** (+0.29%) | ₹100,286.40 | ₹0.00 | 2W / 1L | 1.84% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹98,314.11 | 🔴 **-₹1,685.89** (-1.69%) | ₹55,324.11 | ₹43,300.00 | 0W / 1L | 2.95% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,695.49 | 🔴 **-₹4,304.51** (-4.30%) | ₹64,622.04 | ₹32,364.50 | 0W / 2L | 5.52% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,675.54 | 🔴 **-₹4,324.46** (-4.32%) | ₹64,602.09 | ₹32,364.50 | 0W / 2L | 5.52% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹39,632.75 | 🔴 **-₹60,367.25** (-60.37%) | ₹39,632.75 | ₹0.00 | 0W / 11L | 65.26% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹110,784.56 | 🟢 **+₹10,784.56** (+10.78%) | ₹38,063.16 | ₹70,315.23 | 3W / 2L | 16.82% |
 
@@ -56,6 +56,7 @@
 | **INTRADAY_ORB** | TATASTEEL (MIS 5x) `SHORT` x497 | 161.32 → 162.25 | `STOP_LOSS` | ₹44.19 | 🔴 -₹506.40 | 2026-12-17 12:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-25 09:18 IST]** NSE Holiday — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-24 16:56 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-24 16:04 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
 - **[2026-12-24 15:06 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
@@ -67,4 +68,3 @@
 - **[2026-12-23 15:59 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
 - **[2026-12-23 15:02 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2026-12-23 14:09 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
-- **[2026-12-23 13:14 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.

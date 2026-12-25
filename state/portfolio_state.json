@@ -5,20 +5,20 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-24 16:56 IST",
-  "last_updated_ts": 1798111569,
+  "last_updated_ist": "2026-12-25 09:18 IST",
+  "last_updated_ts": 1798170532,
   "starting_capital": 700000.0,
-  "equity": 636416.35,
-  "cash_inr": 489631.5,
+  "equity": 636396.4,
+  "cash_inr": 489611.55,
   "margin_used_inr": 145979.73,
   "realized_pnl_inr": -59133.7,
   "unrealized_pnl_inr": 805.12,
-  "total_fees_inr": 5255.07,
+  "total_fees_inr": 5275.02,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 36,
-  "macro_regime": "LOW_VOL | NIFTY 25280.4 (-0.96%) | IndiaVIX 12.65 | USD/INR 92.92",
+  "macro_regime": "LOW_VOL | NIFTY 25280.4 (-0.96%) | IndiaVIX 12.65 | USD/INR 92.93",
   "shock_mode": false,
   "india_vix": 12.65,
   "accounts": {
@@ -76,12 +76,12 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95695.49,
-      "cash_inr": 64622.04,
+      "equity": 95675.54,
+      "cash_inr": 64602.09,
       "margin_used_inr": 32364.5,
       "realized_pnl_inr": -2353.1,
       "unrealized_pnl_inr": -1291.05,
-      "total_fees_inr": 660.36,
+      "total_fees_inr": 680.31,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
       "wins": 0,
@@ -157,7 +157,7 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-24",
+      "last_interest_date": "2026-12-25",
       "unrealized_pnl_inr": -602.6,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -204,7 +204,7 @@
       "atr_trail_dist": 23.56,
       "margin_locked_inr": 17127.46,
       "borrowed_inr": 25691.19,
-      "last_interest_date": "2026-12-24",
+      "last_interest_date": "2026-12-25",
       "unrealized_pnl_inr": -688.45,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -2121,13 +2121,13 @@
     {
       "time_ist": "2026-12-24 16:56 IST",
       "equity": 636416.35
+    },
+    {
+      "time_ist": "2026-12-25 09:18 IST",
+      "equity": 636396.4
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-15 10:05 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 9 missed 15m bars cleanly."
-    },
     {
       "time_ist": "2026-12-15 10:05 IST",
       "message": "[INTRADAY_ORB] OPENED ICICIBANK SHORT x126 @ 1662.60 | SL 1671.85 | T1 1648.70 | T2 1636.65 (09:45 ORB Short + VWAP)"
@@ -2603,6 +2603,10 @@
     {
       "time_ist": "2026-12-24 16:56 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-25 09:18 IST",
+      "message": "NSE Holiday — auto-trading activates immediately at 09:15 IST open."
     }
   ]
 }
