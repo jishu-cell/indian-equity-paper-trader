@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-28 17:00 IST",
-  "last_updated_ts": 1798457410,
+  "last_updated_ist": "2026-12-29 10:28 IST",
+  "last_updated_ts": 1798520307,
   "starting_capital": 700000.0,
-  "equity": 636642.0,
-  "cash_inr": 489551.7,
-  "margin_used_inr": 145979.73,
-  "realized_pnl_inr": -59133.7,
-  "unrealized_pnl_inr": 1110.57,
-  "total_fees_inr": 5334.87,
+  "equity": 637288.25,
+  "cash_inr": 506896.0,
+  "margin_used_inr": 113786.72,
+  "realized_pnl_inr": -73906.36,
+  "unrealized_pnl_inr": 16605.53,
+  "total_fees_inr": 5410.92,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
-  "losses": 36,
-  "macro_regime": "LOW_VOL | NIFTY 25390.65 (+0.44%) | IndiaVIX 12.95 | USD/INR 93.5",
+  "losses": 37,
+  "macro_regime": "LOW_VOL | NIFTY 25340.25 (-0.20%) | IndiaVIX 12.93 | USD/INR 93.73",
   "shock_mode": false,
-  "india_vix": 12.95,
+  "india_vix": 12.93,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -63,11 +63,11 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 98201.61,
+      "equity": 98334.11,
       "cash_inr": 55324.11,
       "margin_used_inr": 43300.0,
       "realized_pnl_inr": -1190.8,
-      "unrealized_pnl_inr": -422.5,
+      "unrealized_pnl_inr": -290.0,
       "total_fees_inr": 185.09,
       "peak_equity": 101010.48,
       "max_drawdown_pct": 2.95,
@@ -76,12 +76,12 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95873.44,
-      "cash_inr": 64542.24,
+      "equity": 96245.54,
+      "cash_inr": 64522.29,
       "margin_used_inr": 32364.5,
       "realized_pnl_inr": -2353.1,
-      "unrealized_pnl_inr": -1033.3,
-      "total_fees_inr": 740.16,
+      "unrealized_pnl_inr": -641.25,
+      "total_fees_inr": 760.11,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
       "wins": 0,
@@ -102,16 +102,16 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 110944.76,
-      "cash_inr": 38063.16,
-      "margin_used_inr": 70315.23,
-      "realized_pnl_inr": 9046.51,
-      "unrealized_pnl_inr": 2566.37,
-      "total_fees_inr": 668.12,
-      "peak_equity": 110944.76,
+      "equity": 111086.41,
+      "cash_inr": 55427.41,
+      "margin_used_inr": 38122.22,
+      "realized_pnl_inr": -5726.15,
+      "unrealized_pnl_inr": 17536.78,
+      "total_fees_inr": 724.22,
+      "peak_equity": 111086.41,
       "max_drawdown_pct": 16.82,
       "wins": 3,
-      "losses": 2
+      "losses": 3
     }
   },
   "open_trades": [
@@ -124,7 +124,7 @@
       "initial_qty": 50,
       "remaining_qty": 50,
       "entry_price": 866.0,
-      "live_price": 857.55,
+      "live_price": 860.2,
       "initial_sl": 842.25,
       "sl_price": 842.25,
       "t1_price": 901.6,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 43300.0,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -422.5,
+      "unrealized_pnl_inr": -290.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -149,7 +149,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1646.0,
+      "live_price": 1657.4,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -157,35 +157,13 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-28",
-      "unrealized_pnl_inr": -234.6,
+      "last_interest_date": "2026-12-29",
+      "unrealized_pnl_inr": 27.6,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
       "opened_at_ist": "2026-12-07 09:21 IST",
       "opened_date_ist": "2026-12-07"
-    },
-    {
-      "id": "ARB-0035",
-      "account": "ARBITRAGE_PAIR",
-      "symbol": "HDFCBANK",
-      "pair_b": "ICICIBANK",
-      "instrument": "HDFCBANK/ICICIBANK (Private Bank Pair)",
-      "side": "SHORT_SPREAD",
-      "initial_qty": 1,
-      "remaining_qty": 1,
-      "qty_a": 18.29,
-      "qty_b": 9.68,
-      "entry_price": 52.94,
-      "entry_b": 1662.6,
-      "live_price": 52.1,
-      "sl_price": 53.89,
-      "t1_price": 52.94,
-      "t2_price": 51.78,
-      "margin_locked_inr": 32193.01,
-      "unrealized_pnl_inr": -14877.0,
-      "opened_at_ist": "2026-12-15 10:05 IST",
-      "opened_date_ist": "2026-12-15"
     },
     {
       "id": "POS-0058",
@@ -196,7 +174,7 @@
       "initial_qty": 49,
       "remaining_qty": 49,
       "entry_price": 873.85,
-      "live_price": 857.55,
+      "live_price": 860.2,
       "initial_sl": 850.3,
       "sl_price": 850.3,
       "t1_price": 909.2,
@@ -204,8 +182,8 @@
       "atr_trail_dist": 23.56,
       "margin_locked_inr": 17127.46,
       "borrowed_inr": 25691.19,
-      "last_interest_date": "2026-12-28",
-      "unrealized_pnl_inr": -798.7,
+      "last_interest_date": "2026-12-29",
+      "unrealized_pnl_inr": -668.85,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -225,12 +203,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 227.97,
+      "live_price": 229.11,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17443.37,
+      "unrealized_pnl_inr": 17536.78,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -1099,6 +1077,22 @@
       "net_pnl_inr": -1250.67,
       "opened_at_ist": "2026-12-07 09:21 IST",
       "closed_at_ist": "2026-12-23 09:15 IST"
+    },
+    {
+      "id": "ARB-0035",
+      "account": "ARBITRAGE_PAIR",
+      "symbol": "HDFCBANK",
+      "instrument": "HDFCBANK/ICICIBANK (Private Bank Pair)",
+      "side": "SHORT_SPREAD",
+      "qty": 1,
+      "entry_price": 52.94,
+      "exit_price": 51.76,
+      "exit_reason": "PAIR_TARGET",
+      "fees_inr": 56.1,
+      "gross_pnl_inr": -14772.66,
+      "net_pnl_inr": -14828.76,
+      "opened_at_ist": "2026-12-15 10:05 IST",
+      "closed_at_ist": "2026-12-29 10:15 IST"
     }
   ],
   "equity_history": [
@@ -2189,17 +2183,13 @@
     {
       "time_ist": "2026-12-28 17:00 IST",
       "equity": 636642.0
+    },
+    {
+      "time_ist": "2026-12-29 10:28 IST",
+      "equity": 637288.25
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-15 14:08 IST",
-      "message": "[INTRADAY_ORB] OPENED SBIN SHORT x114 @ 1122.00 | SL 1128.40 | T1 1112.40 | T2 1104.10 (09:45 ORB Short + VWAP)"
-    },
-    {
-      "time_ist": "2026-12-15 14:08 IST",
-      "message": "[INTRADAY_ORB] OPENED TCS LONG x48 @ 2653.60 | SL 2632.65 | T1 2685.05 | T2 2712.30 (09:45 ORB Long + VWAP)"
-    },
     {
       "time_ist": "2026-12-15 14:45 IST",
       "message": "[BTST] CLOSED SUNPHARMA (CNC) LONG x15 (TARGET_1_PARTIAL) | 1981.00 -> 2038.30 | Net: ₹+810.93"
@@ -2671,6 +2661,14 @@
     {
       "time_ist": "2026-12-28 17:00 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-29 10:15 IST",
+      "message": "[ARBITRAGE_PAIR] CLOSED HDFCBANK/ICICIBANK (Private Bank Pair) SHORT_SPREAD x1 (PAIR_TARGET) | 52.94 -> 51.76 | Net: ₹-14,828.76"
+    },
+    {
+      "time_ist": "2026-12-29 10:28 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
     }
   ]
 }
