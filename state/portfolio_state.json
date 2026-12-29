@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-29 11:55 IST",
-  "last_updated_ts": 1798525526,
+  "last_updated_ist": "2026-12-29 13:20 IST",
+  "last_updated_ts": 1798530656,
   "starting_capital": 700000.0,
-  "equity": 636307.57,
-  "cash_inr": 506896.0,
-  "margin_used_inr": 113786.72,
-  "realized_pnl_inr": -73906.36,
-  "unrealized_pnl_inr": 15624.85,
-  "total_fees_inr": 5410.92,
+  "equity": 635680.63,
+  "cash_inr": 522809.85,
+  "margin_used_inr": 96659.26,
+  "realized_pnl_inr": -75060.31,
+  "unrealized_pnl_inr": 16211.52,
+  "total_fees_inr": 5470.58,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
-  "losses": 37,
-  "macro_regime": "LOW_VOL | NIFTY 25281.85 (-0.43%) | IndiaVIX 13.00 | USD/INR 93.63",
+  "losses": 38,
+  "macro_regime": "LOW_VOL | NIFTY 25184.3 (-0.81%) | IndiaVIX 13.24 | USD/INR 93.51",
   "shock_mode": false,
-  "india_vix": 13.0,
+  "india_vix": 13.24,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -63,29 +63,29 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 97911.61,
+      "equity": 97641.61,
       "cash_inr": 55324.11,
       "margin_used_inr": 43300.0,
       "realized_pnl_inr": -1190.8,
-      "unrealized_pnl_inr": -712.5,
+      "unrealized_pnl_inr": -982.5,
       "total_fees_inr": 185.09,
       "peak_equity": 101010.48,
-      "max_drawdown_pct": 3.07,
+      "max_drawdown_pct": 3.34,
       "wins": 0,
       "losses": 1
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95661.29,
-      "cash_inr": 64522.29,
-      "margin_used_inr": 32364.5,
-      "realized_pnl_inr": -2353.1,
-      "unrealized_pnl_inr": -1225.5,
-      "total_fees_inr": 760.11,
+      "equity": 95376.48,
+      "cash_inr": 80436.14,
+      "margin_used_inr": 15237.04,
+      "realized_pnl_inr": -3507.05,
+      "unrealized_pnl_inr": -296.7,
+      "total_fees_inr": 819.77,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
       "wins": 0,
-      "losses": 2
+      "losses": 3
     },
     "FNO_OPTIONS": {
       "starting_capital": 100000.0,
@@ -102,11 +102,11 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 111112.48,
+      "equity": 111040.35,
       "cash_inr": 55427.41,
       "margin_used_inr": 38122.22,
       "realized_pnl_inr": -5726.15,
-      "unrealized_pnl_inr": 17562.85,
+      "unrealized_pnl_inr": 17490.72,
       "total_fees_inr": 724.22,
       "peak_equity": 111112.48,
       "max_drawdown_pct": 16.82,
@@ -124,7 +124,7 @@
       "initial_qty": 50,
       "remaining_qty": 50,
       "entry_price": 866.0,
-      "live_price": 851.75,
+      "live_price": 846.35,
       "initial_sl": 842.25,
       "sl_price": 842.25,
       "t1_price": 901.6,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 43300.0,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -712.5,
+      "unrealized_pnl_inr": -982.5,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -149,7 +149,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1650.0,
+      "live_price": 1643.3,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -158,37 +158,12 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-29",
-      "unrealized_pnl_inr": -142.6,
+      "unrealized_pnl_inr": -296.7,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
       "opened_at_ist": "2026-12-07 09:21 IST",
       "opened_date_ist": "2026-12-07"
-    },
-    {
-      "id": "POS-0058",
-      "account": "POSITIONAL_MTF",
-      "symbol": "HDFCBANK",
-      "instrument": "HDFCBANK (MTF 2.5x)",
-      "side": "LONG",
-      "initial_qty": 49,
-      "remaining_qty": 49,
-      "entry_price": 873.85,
-      "live_price": 851.75,
-      "initial_sl": 850.3,
-      "sl_price": 850.3,
-      "t1_price": 909.2,
-      "t2_price": 944.55,
-      "atr_trail_dist": 23.56,
-      "margin_locked_inr": 17127.46,
-      "borrowed_inr": 25691.19,
-      "last_interest_date": "2026-12-29",
-      "unrealized_pnl_inr": -1082.9,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "reason": "MTF 2.5x Stage Leader",
-      "opened_at_ist": "2026-12-21 09:22 IST",
-      "opened_date_ist": "2026-12-21"
     },
     {
       "id": "ARB-0059",
@@ -203,12 +178,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 229.43,
+      "live_price": 228.56,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17562.85,
+      "unrealized_pnl_inr": 17490.72,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -1093,6 +1068,22 @@
       "net_pnl_inr": -14828.76,
       "opened_at_ist": "2026-12-15 10:05 IST",
       "closed_at_ist": "2026-12-29 10:15 IST"
+    },
+    {
+      "id": "POS-0058",
+      "account": "POSITIONAL_MTF",
+      "symbol": "HDFCBANK",
+      "instrument": "HDFCBANK (MTF 2.5x)",
+      "side": "LONG",
+      "qty": 49,
+      "entry_price": 873.85,
+      "exit_price": 850.3,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 59.66,
+      "gross_pnl_inr": -1153.95,
+      "net_pnl_inr": -1213.61,
+      "opened_at_ist": "2026-12-21 09:22 IST",
+      "closed_at_ist": "2026-12-29 12:00 IST"
     }
   ],
   "equity_history": [
@@ -2191,17 +2182,13 @@
     {
       "time_ist": "2026-12-29 11:55 IST",
       "equity": 636307.57
+    },
+    {
+      "time_ist": "2026-12-29 13:20 IST",
+      "equity": 635680.63
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-15 14:45 IST",
-      "message": "[BTST] CLOSED SUNPHARMA (CNC) LONG x15 (TARGET_1_PARTIAL) | 1981.00 -> 2038.30 | Net: ₹+810.93"
-    },
-    {
-      "time_ist": "2026-12-15 15:00 IST",
-      "message": "[INTRADAY_ORB] CLOSED TCS (MIS 5x) LONG x48 (STOP_LOSS) | 2653.60 -> 2632.65 | Net: ₹-1,063.51"
-    },
     {
       "time_ist": "2026-12-15 15:15 IST",
       "message": "[BTST] CLOSED SUNPHARMA (CNC) LONG x16 (BTST_NEXT_DAY_EXIT) | 1981.00 -> 2039.30 | Net: ₹+882.17"
@@ -2673,6 +2660,14 @@
     {
       "time_ist": "2026-12-29 11:55 IST",
       "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-29 12:00 IST",
+      "message": "[POSITIONAL_MTF] CLOSED HDFCBANK (MTF 2.5x) LONG x49 (STOP_LOSS) | 873.85 -> 850.30 | Net: ₹-1,213.61"
+    },
+    {
+      "time_ist": "2026-12-29 13:20 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 8 missed 15m bars cleanly."
     }
   ]
 }
