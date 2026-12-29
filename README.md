@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 16:10 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25274.85 (-0.46%) | IndiaVIX 13.10 | USD/INR 93.57`
+- **Updated:** `2026-12-29 17:03 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25274.85 (-0.46%) | IndiaVIX 13.10 | USD/INR 93.57`
 - **Combined Portfolio:** `₹700,000.00` → **`₹635,743.59`** (🔴 **Net P&L:** `-₹64,256.41` / `-9.18%` | **Fees & MTF Int:** `₹5,470.58`)
 
 ## Live Green/Red P&L Ticker
@@ -54,7 +54,7 @@
 | **INTRADAY_ORB** | HAL (MIS 5x) `SHORT` x14 | 5457.50 → 5420.50 | `EOD_SQUARE_OFF_1515` | ₹42.77 | 🟢 +₹475.23 | 2026-12-17 15:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-29 16:10 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-29 17:03 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-29 16:10 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-29 15:19 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-29 14:23 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
