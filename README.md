@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 10:22 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25435.4 (+0.64%) | IndiaVIX 12.63 | USD/INR 93.68`
-- **Combined Portfolio:** `₹700,000.00` → **`₹636,038.09`** (🔴 **Net P&L:** `-₹63,961.91` / `-9.14%` | **Fees & MTF Int:** `₹5,479.97`)
+- **Updated:** `2026-12-30 11:19 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25257.55 (-0.07%) | IndiaVIX 12.90 | USD/INR 93.66`
+- **Combined Portfolio:** `₹700,000.00` → **`₹635,522.72`** (🔴 **Net P&L:** `-₹64,477.28` / `-9.21%` | **Fees & MTF Int:** `₹5,540.08`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹636,038.09 | Net P&L: -₹63,961.91 (-9.14%) | Cash: ₹522,800.46 | Margin: ₹96,659.26
+- TOTAL   | ₹635,522.72 | Net P&L: -₹64,477.28 (-9.21%) | Cash: ₹564,852.85 | Margin: ₹53,359.26
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -22,21 +22,21 @@
 | **INTRADAY_ORB** | ₹100,000.00 | ₹91,703.04 | 🔴 **-₹8,296.96** (-8.30%) | ₹91,703.04 | ₹0.00 | 13W / 19L | 8.60% |
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,286.40 | 🟢 **+₹286.40** (+0.29%) | ₹100,286.40 | ₹0.00 | 2W / 1L | 1.84% |
-| **SWING_1H_1D** | ₹100,000.00 | ₹97,834.11 | 🔴 **-₹2,165.89** (-2.17%) | ₹55,324.11 | ₹43,300.00 | 0W / 1L | 3.34% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,557.99 | 🔴 **-₹4,442.01** (-4.44%) | ₹80,426.75 | ₹15,237.04 | 0W / 3L | 5.52% |
+| **SWING_1H_1D** | ₹100,000.00 | ₹97,376.50 | 🔴 **-₹2,623.50** (-2.62%) | ₹97,376.50 | ₹0.00 | 0W / 2L | 3.60% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,516.59 | 🔴 **-₹4,483.41** (-4.48%) | ₹80,426.75 | ₹15,237.04 | 0W / 3L | 5.52% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹39,632.75 | 🔴 **-₹60,367.25** (-60.37%) | ₹39,632.75 | ₹0.00 | 0W / 11L | 65.26% |
-| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹111,023.80 | 🟢 **+₹11,023.80** (+11.02%) | ₹55,427.41 | ₹38,122.22 | 3W / 3L | 16.82% |
+| **ARBITRAGE_PAIR** | ₹100,000.00 | ₹111,007.44 | 🟢 **+₹11,007.44** (+11.01%) | ₹55,427.41 | ₹38,122.22 | 3W / 3L | 16.82% |
 
-## Active Open Positions (3)
+## Active Open Positions (2)
 | Account | Instrument & Side | Qty & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` | x50 (₹43,300.00) | 866.00 | 850.20 | 842.25 / 901.60 / 932.45 | 🔴 -₹790.00 |
-| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1651.60 | 1604.90 / 1733.15 / 1810.10 | 🔴 -₹105.80 |
-| **ARBITRAGE_PAIR** | TCS/INFY (IT Largecap Pair) `LONG_SPREAD` | x1 (₹38,122.22) | 226.62 | 228.34 | 222.54 / 226.62 / 231.61 | 🟢 +₹17,474.17 |
+| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1649.80 | 1604.90 / 1733.15 / 1810.10 | 🔴 -₹147.20 |
+| **ARBITRAGE_PAIR** | TCS/INFY (IT Largecap Pair) `LONG_SPREAD` | x1 (₹38,122.22) | 226.62 | 228.15 | 222.54 / 226.62 / 231.61 | 🟢 +₹17,457.81 |
 
-## Recent Closed Trades (56)
+## Recent Closed Trades (57)
 | Account | Instrument & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
 | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| **SWING_1H_1D** | HDFCBANK (CNC) `LONG` x50 | 866.00 → 842.25 | `STOP_LOSS` | ₹60.11 | 🔴 -₹1,247.61 | 2026-12-30 11:00 IST |
 | **POSITIONAL_MTF** | HDFCBANK (MTF 2.5x) `LONG` x49 | 873.85 → 850.30 | `STOP_LOSS` | ₹59.66 | 🔴 -₹1,213.61 | 2026-12-29 12:00 IST |
 | **ARBITRAGE_PAIR** | HDFCBANK/ICICIBANK (Private Bank Pair) `SHORT_SPREAD` x1 | 52.94 → 51.76 | `PAIR_TARGET` | ₹56.10 | 🔴 -₹14,828.76 | 2026-12-29 10:15 IST |
 | **SWING_1H_1D** | ICICIBANK (CNC) `LONG` x26 | 1656.20 → 1610.40 | `STOP_LOSS` | ₹59.87 | 🔴 -₹1,250.67 | 2026-12-23 09:15 IST |
@@ -51,9 +51,10 @@
 | **INTRADAY_ORB** | LT (MIS 5x) `LONG` x38 | 4356.30 → 4326.50 | `STOP_LOSS` | ₹69.32 | 🔴 -₹1,201.72 | 2026-12-18 11:45 IST |
 | **INTRADAY_ORB** | HAL (MIS 5x) `LONG` x30 | 5458.00 → 5420.35 | `STOP_LOSS` | ₹68.78 | 🔴 -₹1,198.28 | 2026-12-18 10:15 IST |
 | **INTRADAY_ORB** | HDFCBANK (MIS 5x) `LONG` x198 | 874.30 → 876.20 | `EOD_SQUARE_OFF_1515` | ₹72.05 | 🟢 +₹304.15 | 2026-12-17 15:15 IST |
-| **INTRADAY_ORB** | HAL (MIS 5x) `SHORT` x14 | 5457.50 → 5420.50 | `EOD_SQUARE_OFF_1515` | ₹42.77 | 🟢 +₹475.23 | 2026-12-17 15:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-30 11:19 IST]** OFFLINE CATCH-UP: Replayed 8 missed 15m bars cleanly.
+- **[2026-12-30 11:00 IST]** [SWING_1H_1D] CLOSED HDFCBANK (CNC) LONG x50 (STOP_LOSS) | 866.00 -> 842.25 | Net: ₹-1,247.61
 - **[2026-12-30 10:22 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-30 09:20 IST]** OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly.
 - **[2026-12-29 17:03 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
@@ -64,5 +65,3 @@
 - **[2026-12-29 12:00 IST]** [POSITIONAL_MTF] CLOSED HDFCBANK (MTF 2.5x) LONG x49 (STOP_LOSS) | 873.85 -> 850.30 | Net: ₹-1,213.61
 - **[2026-12-29 11:55 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-29 10:15 IST]** [ARBITRAGE_PAIR] CLOSED HDFCBANK/ICICIBANK (Private Bank Pair) SHORT_SPREAD x1 (PAIR_TARGET) | 52.94 -> 51.76 | Net: ₹-14,828.76
-- **[2026-12-28 17:00 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
-- **[2026-12-28 16:09 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
