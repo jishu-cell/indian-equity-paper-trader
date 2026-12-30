@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-30 09:20 IST",
-  "last_updated_ts": 1798602614,
+  "last_updated_ist": "2026-12-30 10:22 IST",
+  "last_updated_ts": 1798606366,
   "starting_capital": 700000.0,
-  "equity": 635734.2,
+  "equity": 636038.09,
   "cash_inr": 522800.46,
   "margin_used_inr": 96659.26,
   "realized_pnl_inr": -75060.31,
-  "unrealized_pnl_inr": 16274.48,
+  "unrealized_pnl_inr": 16578.37,
   "total_fees_inr": 5479.97,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 38,
-  "macro_regime": "LOW_VOL | NIFTY 25416.35 (+0.56%) | IndiaVIX 12.65 | USD/INR 93.62",
+  "macro_regime": "LOW_VOL | NIFTY 25435.4 (+0.64%) | IndiaVIX 12.63 | USD/INR 93.68",
   "shock_mode": false,
-  "india_vix": 12.65,
+  "india_vix": 12.63,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -63,11 +63,11 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 97861.61,
+      "equity": 97834.11,
       "cash_inr": 55324.11,
       "margin_used_inr": 43300.0,
       "realized_pnl_inr": -1190.8,
-      "unrealized_pnl_inr": -762.5,
+      "unrealized_pnl_inr": -790.0,
       "total_fees_inr": 185.09,
       "peak_equity": 101010.48,
       "max_drawdown_pct": 3.34,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95339.49,
+      "equity": 95557.99,
       "cash_inr": 80426.75,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
-      "unrealized_pnl_inr": -324.3,
+      "unrealized_pnl_inr": -105.8,
       "total_fees_inr": 829.16,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
@@ -102,11 +102,11 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 110910.91,
+      "equity": 111023.8,
       "cash_inr": 55427.41,
       "margin_used_inr": 38122.22,
       "realized_pnl_inr": -5726.15,
-      "unrealized_pnl_inr": 17361.28,
+      "unrealized_pnl_inr": 17474.17,
       "total_fees_inr": 724.22,
       "peak_equity": 111112.48,
       "max_drawdown_pct": 16.82,
@@ -124,7 +124,7 @@
       "initial_qty": 50,
       "remaining_qty": 50,
       "entry_price": 866.0,
-      "live_price": 850.75,
+      "live_price": 850.2,
       "initial_sl": 842.25,
       "sl_price": 842.25,
       "t1_price": 901.6,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 43300.0,
       "borrowed_inr": 0.0,
       "last_interest_date": "2026-12-07",
-      "unrealized_pnl_inr": -762.5,
+      "unrealized_pnl_inr": -790.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "1H+1D EMA20 Trend Swing",
@@ -149,7 +149,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1642.1,
+      "live_price": 1651.6,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -158,7 +158,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-30",
-      "unrealized_pnl_inr": -324.3,
+      "unrealized_pnl_inr": -105.8,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -178,12 +178,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 226.98,
+      "live_price": 228.34,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17361.28,
+      "unrealized_pnl_inr": 17474.17,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -2206,13 +2206,13 @@
     {
       "time_ist": "2026-12-30 09:20 IST",
       "equity": 635734.2
+    },
+    {
+      "time_ist": "2026-12-30 10:22 IST",
+      "equity": 636038.09
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-16 09:45 IST",
-      "message": "[POSITIONAL_MTF] CLOSED SBIN (MTF 2.5x) LONG x34 (STOP_LOSS) | 1129.00 -> 1094.05 | Net: ₹-1,243.50"
-    },
     {
       "time_ist": "2026-12-16 09:56 IST",
       "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
@@ -2688,6 +2688,10 @@
     {
       "time_ist": "2026-12-30 09:20 IST",
       "message": "OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-30 10:22 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
     }
   ]
 }
