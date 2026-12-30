@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-30 12:16 IST",
-  "last_updated_ts": 1798613193,
+  "last_updated_ist": "2026-12-30 13:23 IST",
+  "last_updated_ts": 1798617218,
   "starting_capital": 700000.0,
-  "equity": 635351.33,
+  "equity": 635295.33,
   "cash_inr": 564852.85,
   "margin_used_inr": 53359.26,
   "realized_pnl_inr": -76247.81,
-  "unrealized_pnl_inr": 17139.22,
+  "unrealized_pnl_inr": 17083.22,
   "total_fees_inr": 5540.08,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 39,
-  "macro_regime": "LOW_VOL | NIFTY 25213.45 (-0.24%) | IndiaVIX 12.99 | USD/INR 93.64",
+  "macro_regime": "LOW_VOL | NIFTY 25109.65 (-0.65%) | IndiaVIX 13.33 | USD/INR 93.68",
   "shock_mode": false,
-  "india_vix": 12.99,
+  "india_vix": 13.33,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95327.99,
+      "equity": 95176.19,
       "cash_inr": 80426.75,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
-      "unrealized_pnl_inr": -335.8,
+      "unrealized_pnl_inr": -487.6,
       "total_fees_inr": 829.16,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
@@ -102,13 +102,13 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 111024.65,
+      "equity": 111120.45,
       "cash_inr": 55427.41,
       "margin_used_inr": 38122.22,
       "realized_pnl_inr": -5726.15,
-      "unrealized_pnl_inr": 17475.02,
+      "unrealized_pnl_inr": 17570.82,
       "total_fees_inr": 724.22,
-      "peak_equity": 111112.48,
+      "peak_equity": 111120.45,
       "max_drawdown_pct": 16.82,
       "wins": 3,
       "losses": 3
@@ -124,7 +124,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1641.6,
+      "live_price": 1635.0,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-30",
-      "unrealized_pnl_inr": -335.8,
+      "unrealized_pnl_inr": -487.6,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -153,12 +153,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 228.36,
+      "live_price": 229.52,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17475.02,
+      "unrealized_pnl_inr": 17570.82,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -2209,13 +2209,13 @@
     {
       "time_ist": "2026-12-30 12:16 IST",
       "equity": 635351.33
+    },
+    {
+      "time_ist": "2026-12-30 13:23 IST",
+      "equity": 635295.33
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-16 09:56 IST",
-      "message": "[POSITIONAL_MTF] OPENED AXISBANK LONG x26 @ 1449.60 | SL 1404.80 | T1 1516.80 | T2 1584.05 (MTF 2.5x Stage Leader)"
-    },
     {
       "time_ist": "2026-12-16 10:44 IST",
       "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
@@ -2691,6 +2691,10 @@
     {
       "time_ist": "2026-12-30 12:16 IST",
       "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-30 13:23 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
     }
   ]
 }

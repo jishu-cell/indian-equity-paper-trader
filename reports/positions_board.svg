@@ -9,11 +9,11 @@
 <text x="20" y="78" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">POSITIONAL_MTF | ICICIBANK (MTF 2.5x)</text>
 <text x="315" y="78" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG x23</text>
 <text x="455" y="78" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1656.20</text>
-<text x="580" y="78" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1641.60</text>
-<text x="775" y="78" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹335.80</text>
+<text x="580" y="78" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">1635.00</text>
+<text x="775" y="78" fill="#ef4444" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">-₹487.60</text>
 <text x="20" y="112" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ARBITRAGE_PAIR | TCS/INFY (IT Largecap Pair)</text>
 <text x="315" y="112" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">LONG_SPREAD x1</text>
 <text x="455" y="112" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">226.62</text>
-<text x="580" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">228.36</text>
-<text x="775" y="112" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹17,475.02</text>
+<text x="580" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">229.52</text>
+<text x="775" y="112" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+₹17,570.82</text>
 </svg>
