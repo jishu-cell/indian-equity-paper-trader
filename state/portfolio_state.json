@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-29 17:03 IST",
-  "last_updated_ts": 1798543986,
+  "last_updated_ist": "2026-12-30 09:20 IST",
+  "last_updated_ts": 1798602614,
   "starting_capital": 700000.0,
-  "equity": 635743.59,
-  "cash_inr": 522809.85,
+  "equity": 635734.2,
+  "cash_inr": 522800.46,
   "margin_used_inr": 96659.26,
   "realized_pnl_inr": -75060.31,
   "unrealized_pnl_inr": 16274.48,
-  "total_fees_inr": 5470.58,
+  "total_fees_inr": 5479.97,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 38,
-  "macro_regime": "LOW_VOL | NIFTY 25274.85 (-0.46%) | IndiaVIX 13.10 | USD/INR 93.57",
+  "macro_regime": "LOW_VOL | NIFTY 25416.35 (+0.56%) | IndiaVIX 12.65 | USD/INR 93.62",
   "shock_mode": false,
-  "india_vix": 13.1,
+  "india_vix": 12.65,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,12 +76,12 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95348.88,
-      "cash_inr": 80436.14,
+      "equity": 95339.49,
+      "cash_inr": 80426.75,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
       "unrealized_pnl_inr": -324.3,
-      "total_fees_inr": 819.77,
+      "total_fees_inr": 829.16,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 5.52,
       "wins": 0,
@@ -157,7 +157,7 @@
       "atr_trail_dist": 51.3,
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
-      "last_interest_date": "2026-12-29",
+      "last_interest_date": "2026-12-30",
       "unrealized_pnl_inr": -324.3,
       "t1_hit": false,
       "breakeven_armed": false,
@@ -2202,13 +2202,13 @@
     {
       "time_ist": "2026-12-29 17:03 IST",
       "equity": 635743.59
+    },
+    {
+      "time_ist": "2026-12-30 09:20 IST",
+      "equity": 635734.2
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-16 09:15 IST",
-      "message": "[FNO_OPTIONS] CLOSED BANKNIFTY Bull Call 64200/65300 CE DEBIT_SPREAD x1 (STOP_LOSS) | 355.68 -> 157.71 | Net: ₹-5,974.10"
-    },
     {
       "time_ist": "2026-12-16 09:45 IST",
       "message": "[POSITIONAL_MTF] CLOSED SBIN (MTF 2.5x) LONG x34 (STOP_LOSS) | 1129.00 -> 1094.05 | Net: ₹-1,243.50"
@@ -2684,6 +2684,10 @@
     {
       "time_ist": "2026-12-29 17:03 IST",
       "message": "NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open."
+    },
+    {
+      "time_ist": "2026-12-30 09:20 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly."
     }
   ]
 }

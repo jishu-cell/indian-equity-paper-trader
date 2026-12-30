@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 17:03 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25274.85 (-0.46%) | IndiaVIX 13.10 | USD/INR 93.57`
-- **Combined Portfolio:** `₹700,000.00` → **`₹635,743.59`** (🔴 **Net P&L:** `-₹64,256.41` / `-9.18%` | **Fees & MTF Int:** `₹5,470.58`)
+- **Updated:** `2026-12-30 09:20 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25416.35 (+0.56%) | IndiaVIX 12.65 | USD/INR 93.62`
+- **Combined Portfolio:** `₹700,000.00` → **`₹635,734.20`** (🔴 **Net P&L:** `-₹64,265.80` / `-9.18%` | **Fees & MTF Int:** `₹5,479.97`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹635,743.59 | Net P&L: -₹64,256.41 (-9.18%) | Cash: ₹522,809.85 | Margin: ₹96,659.26
+- TOTAL   | ₹635,734.20 | Net P&L: -₹64,265.80 (-9.18%) | Cash: ₹522,800.46 | Margin: ₹96,659.26
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,7 +23,7 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,286.40 | 🟢 **+₹286.40** (+0.29%) | ₹100,286.40 | ₹0.00 | 2W / 1L | 1.84% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹97,861.61 | 🔴 **-₹2,138.39** (-2.14%) | ₹55,324.11 | ₹43,300.00 | 0W / 1L | 3.34% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,348.88 | 🔴 **-₹4,651.12** (-4.65%) | ₹80,436.14 | ₹15,237.04 | 0W / 3L | 5.52% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,339.49 | 🔴 **-₹4,660.51** (-4.66%) | ₹80,426.75 | ₹15,237.04 | 0W / 3L | 5.52% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹39,632.75 | 🔴 **-₹60,367.25** (-60.37%) | ₹39,632.75 | ₹0.00 | 0W / 11L | 65.26% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹110,910.91 | 🟢 **+₹10,910.91** (+10.91%) | ₹55,427.41 | ₹38,122.22 | 3W / 3L | 16.82% |
 
@@ -54,6 +54,7 @@
 | **INTRADAY_ORB** | HAL (MIS 5x) `SHORT` x14 | 5457.50 → 5420.50 | `EOD_SQUARE_OFF_1515` | ₹42.77 | 🟢 +₹475.23 | 2026-12-17 15:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-30 09:20 IST]** OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly.
 - **[2026-12-29 17:03 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-29 16:10 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-29 15:19 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
@@ -65,4 +66,3 @@
 - **[2026-12-28 17:00 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-28 16:09 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
 - **[2026-12-28 15:14 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
-- **[2026-12-28 14:18 IST]** OFFLINE CATCH-UP: Replayed 8 missed 15m bars cleanly.
