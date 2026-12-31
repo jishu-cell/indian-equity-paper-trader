@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-31 16:07 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25309.9 (+0.92%) | IndiaVIX 13.39 | USD/INR 93.46`
+- **Updated:** `2026-12-31 16:58 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25309.9 (+0.92%) | IndiaVIX 13.39 | USD/INR 93.46`
 - **Combined Portfolio:** `₹700,000.00` → **`₹635,161.72`** (🔴 **Net P&L:** `-₹64,838.28` / `-9.26%` | **Fees & MTF Int:** `₹5,608.53`)
 
 ## Live Green/Red P&L Ticker
@@ -52,7 +52,7 @@
 | **INTRADAY_ORB** | HAL (MIS 5x) `LONG` x30 | 5458.00 → 5420.35 | `STOP_LOSS` | ₹68.78 | 🔴 -₹1,198.28 | 2026-12-18 10:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-31 16:07 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2026-12-31 16:58 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-31 16:07 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-31 15:30 IST]** [ARBITRAGE_PAIR] CLOSED TCS/INFY (IT Largecap Pair) LONG_SPREAD x1 (PAIR_TARGET) | 226.62 -> 231.86 | Net: ₹+17,704.20
 - **[2026-12-31 15:18 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
