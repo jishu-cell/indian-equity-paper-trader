@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-31 09:19 IST",
-  "last_updated_ts": 1798688953,
+  "last_updated_ist": "2026-12-31 10:12 IST",
+  "last_updated_ts": 1798692166,
   "starting_capital": 700000.0,
-  "equity": 634265.31,
+  "equity": 635041.31,
   "cash_inr": 564843.46,
   "margin_used_inr": 53359.26,
   "realized_pnl_inr": -76247.81,
-  "unrealized_pnl_inr": 16062.59,
+  "unrealized_pnl_inr": 16838.59,
   "total_fees_inr": 5549.47,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 39,
-  "macro_regime": "NORMAL | NIFTY 25065.8 (-0.05%) | IndiaVIX 13.54 | USD/INR 93.86",
+  "macro_regime": "NORMAL | NIFTY 25112.9 (+0.14%) | IndiaVIX 13.57 | USD/INR 93.88",
   "shock_mode": false,
-  "india_vix": 13.54,
+  "india_vix": 13.57,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 94637.8,
+      "equity": 95047.2,
       "cash_inr": 80417.36,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
-      "unrealized_pnl_inr": -1016.6,
+      "unrealized_pnl_inr": -607.2,
       "total_fees_inr": 838.55,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 6.02,
@@ -102,11 +102,11 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 110628.82,
+      "equity": 110995.42,
       "cash_inr": 55427.41,
       "margin_used_inr": 38122.22,
       "realized_pnl_inr": -5726.15,
-      "unrealized_pnl_inr": 17079.19,
+      "unrealized_pnl_inr": 17445.79,
       "total_fees_inr": 724.22,
       "peak_equity": 111234.83,
       "max_drawdown_pct": 16.82,
@@ -124,7 +124,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1612.0,
+      "live_price": 1629.8,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-31",
-      "unrealized_pnl_inr": -1016.6,
+      "unrealized_pnl_inr": -607.2,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -153,12 +153,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 223.57,
+      "live_price": 228.01,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17079.19,
+      "unrealized_pnl_inr": 17445.79,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -2233,13 +2233,13 @@
     {
       "time_ist": "2026-12-31 09:19 IST",
       "equity": 634265.31
+    },
+    {
+      "time_ist": "2026-12-31 10:12 IST",
+      "equity": 635041.31
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-16 12:00 IST",
-      "message": "[INTRADAY_ORB] RELIANCE SHORT armed Breakeven SL @ 1260.00"
-    },
     {
       "time_ist": "2026-12-16 12:00 IST",
       "message": "[INTRADAY_ORB] CLOSED RELIANCE (MIS 5x) SHORT x66 (TARGET_1_PARTIAL) | 1260.00 -> 1247.30 | Net: ₹+793.50"
@@ -2715,6 +2715,10 @@
     {
       "time_ist": "2026-12-31 09:19 IST",
       "message": "OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-31 10:12 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
     }
   ]
 }
