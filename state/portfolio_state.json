@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-31 13:24 IST",
-  "last_updated_ts": 1798703685,
+  "last_updated_ist": "2026-12-31 14:20 IST",
+  "last_updated_ts": 1798707050,
   "starting_capital": 700000.0,
-  "equity": 635206.65,
+  "equity": 635093.47,
   "cash_inr": 564843.46,
   "margin_used_inr": 53359.26,
   "realized_pnl_inr": -76247.81,
-  "unrealized_pnl_inr": 17003.93,
+  "unrealized_pnl_inr": 16890.75,
   "total_fees_inr": 5549.47,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 18,
   "losses": 39,
-  "macro_regime": "LOW_VOL | NIFTY 25200.25 (+0.48%) | IndiaVIX 13.35 | USD/INR 93.7",
+  "macro_regime": "LOW_VOL | NIFTY 25198.45 (+0.48%) | IndiaVIX 13.44 | USD/INR 93.72",
   "shock_mode": false,
-  "india_vix": 13.35,
+  "india_vix": 13.44,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 94927.6,
+      "equity": 94831.0,
       "cash_inr": 80417.36,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
-      "unrealized_pnl_inr": -726.8,
+      "unrealized_pnl_inr": -823.4,
       "total_fees_inr": 838.55,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 6.02,
@@ -102,11 +102,11 @@
     },
     "ARBITRAGE_PAIR": {
       "starting_capital": 100000.0,
-      "equity": 111280.36,
+      "equity": 111263.78,
       "cash_inr": 55427.41,
       "margin_used_inr": 38122.22,
       "realized_pnl_inr": -5726.15,
-      "unrealized_pnl_inr": 17730.73,
+      "unrealized_pnl_inr": 17714.15,
       "total_fees_inr": 724.22,
       "peak_equity": 111280.36,
       "max_drawdown_pct": 16.82,
@@ -124,7 +124,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1624.6,
+      "live_price": 1620.4,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2026-12-31",
-      "unrealized_pnl_inr": -726.8,
+      "unrealized_pnl_inr": -823.4,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -153,12 +153,12 @@
       "qty_b": 17.21,
       "entry_price": 226.62,
       "entry_b": 1107.6,
-      "live_price": 231.47,
+      "live_price": 231.28,
       "sl_price": 222.54,
       "t1_price": 226.62,
       "t2_price": 231.61,
       "margin_locked_inr": 38122.22,
-      "unrealized_pnl_inr": 17730.73,
+      "unrealized_pnl_inr": 17714.15,
       "opened_at_ist": "2026-12-21 09:22 IST",
       "opened_date_ist": "2026-12-21"
     }
@@ -2249,13 +2249,13 @@
     {
       "time_ist": "2026-12-31 13:24 IST",
       "equity": 635206.65
+    },
+    {
+      "time_ist": "2026-12-31 14:20 IST",
+      "equity": 635093.47
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-16 15:15 IST",
-      "message": "[INTRADAY_ORB] CLOSED RELIANCE (MIS 5x) SHORT x67 (EOD_SQUARE_OFF_1515) | 1260.00 -> 1240.40 | Net: ₹+1,268.27"
-    },
     {
       "time_ist": "2026-12-16 15:15 IST",
       "message": "[INTRADAY_ORB] CLOSED ICICIBANK (MIS 5x) SHORT x109 (EOD_SQUARE_OFF_1515) | 1644.70 -> 1638.20 | Net: ₹+634.93"
@@ -2731,6 +2731,10 @@
     {
       "time_ist": "2026-12-31 13:24 IST",
       "message": "OFFLINE CATCH-UP: Replayed 8 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-31 14:20 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
     }
   ]
 }
