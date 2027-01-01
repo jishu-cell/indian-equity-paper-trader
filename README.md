@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2027-01-01 15:38 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25292.8 (-0.07%) | IndiaVIX 13.26 | USD/INR 93.56`
-- **Combined Portfolio:** `₹700,000.00` → **`₹635,299.53`** (🔴 **Net P&L:** `-₹64,700.47` / `-9.24%` | **Fees & MTF Int:** `₹5,617.92`)
+- **Updated:** `2027-01-01 16:26 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25275.5 (-0.14%) | IndiaVIX 13.37 | USD/INR 93.56`
+- **Combined Portfolio:** `₹700,000.00` → **`₹635,235.13`** (🔴 **Net P&L:** `-₹64,764.87` / `-9.25%` | **Fees & MTF Int:** `₹5,617.92`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹635,299.53 | Net P&L: -₹64,700.47 (-9.24%) | Cash: ₹620,660.49 | Margin: ₹15,237.04
+- TOTAL   | ₹635,235.13 | Net P&L: -₹64,764.87 (-9.25%) | Cash: ₹620,660.49 | Margin: ₹15,237.04
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,14 +23,14 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,286.40 | 🟢 **+₹286.40** (+0.29%) | ₹100,286.40 | ₹0.00 | 2W / 1L | 1.84% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹97,376.50 | 🔴 **-₹2,623.50** (-2.62%) | ₹97,376.50 | ₹0.00 | 0W / 2L | 3.60% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹95,047.01 | 🔴 **-₹4,952.99** (-4.95%) | ₹80,407.97 | ₹15,237.04 | 0W / 3L | 6.02% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹94,982.61 | 🔴 **-₹5,017.39** (-5.02%) | ₹80,407.97 | ₹15,237.04 | 0W / 3L | 6.02% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹39,632.75 | 🔴 **-₹60,367.25** (-60.37%) | ₹39,632.75 | ₹0.00 | 0W / 11L | 65.26% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹111,253.83 | 🟢 **+₹11,253.83** (+11.25%) | ₹111,253.83 | ₹0.00 | 4W / 3L | 16.82% |
 
 ## Active Open Positions (1)
 | Account | Instrument & Side | Qty & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1630.20 | 1604.90 / 1733.15 / 1810.10 | 🔴 -₹598.00 |
+| **POSITIONAL_MTF** | ICICIBANK (MTF 2.5x) `LONG` | x23 (₹15,237.04) | 1656.20 | 1627.40 | 1604.90 / 1733.15 / 1810.10 | 🔴 -₹662.40 |
 
 ## Recent Closed Trades (58)
 | Account | Instrument & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -52,7 +52,7 @@
 | **INTRADAY_ORB** | HAL (MIS 5x) `LONG` x30 | 5458.00 → 5420.35 | `STOP_LOSS` | ₹68.78 | 🔴 -₹1,198.28 | 2026-12-18 10:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2027-01-01 15:38 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
+- **[2027-01-01 16:26 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2027-01-01 15:38 IST]** OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly.
 - **[2027-01-01 13:46 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2027-01-01 11:25 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
