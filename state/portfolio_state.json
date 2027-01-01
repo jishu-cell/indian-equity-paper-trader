@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2027-01-01 11:25 IST",
-  "last_updated_ts": 1798782910,
+  "last_updated_ist": "2027-01-01 12:34 IST",
+  "last_updated_ts": 1798787050,
   "starting_capital": 700000.0,
-  "equity": 635589.33,
+  "equity": 635472.03,
   "cash_inr": 620660.49,
   "margin_used_inr": 15237.04,
   "realized_pnl_inr": -58484.55,
-  "unrealized_pnl_inr": -308.2,
+  "unrealized_pnl_inr": -425.5,
   "total_fees_inr": 5617.92,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 19,
   "losses": 39,
-  "macro_regime": "LOW_VOL | NIFTY 25298.5 (-0.05%) | IndiaVIX 13.40 | USD/INR 93.62",
+  "macro_regime": "LOW_VOL | NIFTY 25306.3 (-0.01%) | IndiaVIX 13.37 | USD/INR 93.63",
   "shock_mode": false,
-  "india_vix": 13.4,
+  "india_vix": 13.37,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 95336.81,
+      "equity": 95219.51,
       "cash_inr": 80407.97,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
-      "unrealized_pnl_inr": -308.2,
+      "unrealized_pnl_inr": -425.5,
       "total_fees_inr": 847.94,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 6.02,
@@ -124,7 +124,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1642.8,
+      "live_price": 1637.7,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2027-01-01",
-      "unrealized_pnl_inr": -308.2,
+      "unrealized_pnl_inr": -425.5,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -1072,10 +1072,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-06 23:21 IST",
-      "equity": 700000.0
-    },
     {
       "time_ist": "2026-12-06 23:28 IST",
       "equity": 700000.0
@@ -2271,13 +2267,13 @@
     {
       "time_ist": "2027-01-01 11:25 IST",
       "equity": 635589.33
+    },
+    {
+      "time_ist": "2027-01-01 12:34 IST",
+      "equity": 635472.03
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-17 09:55 IST",
-      "message": "[INTRADAY_ORB] OPENED MARUTI SHORT x9 @ 13273.00 | SL 13393.80 | T1 13091.85 | T2 12934.80 (09:45 ORB Short + VWAP)"
-    },
     {
       "time_ist": "2026-12-17 09:55 IST",
       "message": "[INTRADAY_ORB] OPENED M&M SHORT x41 @ 3405.70 | SL 3433.70 | T1 3363.75 | T2 3327.35 (09:45 ORB Short + VWAP)"
@@ -2753,6 +2749,10 @@
     {
       "time_ist": "2027-01-01 11:25 IST",
       "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2027-01-01 12:34 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
     }
   ]
 }
