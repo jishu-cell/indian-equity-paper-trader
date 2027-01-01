@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-31 16:58 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `LOW_VOL | NIFTY 25309.9 (+0.92%) | IndiaVIX 13.39 | USD/INR 93.46`
-- **Combined Portfolio:** `₹700,000.00` → **`₹635,161.72`** (🔴 **Net P&L:** `-₹64,838.28` / `-9.26%` | **Fees & MTF Int:** `₹5,608.53`)
+- **Updated:** `2027-01-01 09:22 IST` | **Campaign:** `2026-12-06 → 2026-12-20` | **Macro:** `NORMAL | NIFTY 25197.85 (-0.44%) | IndiaVIX 13.60 | USD/INR 93.61`
+- **Combined Portfolio:** `₹700,000.00` → **`₹635,152.33`** (🔴 **Net P&L:** `-₹64,847.67` / `-9.26%` | **Fees & MTF Int:** `₹5,617.92`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹635,161.72 | Net P&L: -₹64,838.28 (-9.26%) | Cash: ₹620,669.88 | Margin: ₹15,237.04
+- TOTAL   | ₹635,152.33 | Net P&L: -₹64,847.67 (-9.26%) | Cash: ₹620,660.49 | Margin: ₹15,237.04
 ```
 
 ## 7 Strategy Accounts (₹1,00,000 Each)
@@ -23,7 +23,7 @@
 | **SCALP_15M** | ₹100,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **BTST** | ₹100,000.00 | ₹100,286.40 | 🟢 **+₹286.40** (+0.29%) | ₹100,286.40 | ₹0.00 | 2W / 1L | 1.84% |
 | **SWING_1H_1D** | ₹100,000.00 | ₹97,376.50 | 🔴 **-₹2,623.50** (-2.62%) | ₹97,376.50 | ₹0.00 | 0W / 2L | 3.60% |
-| **POSITIONAL_MTF** | ₹100,000.00 | ₹94,909.20 | 🔴 **-₹5,090.80** (-5.09%) | ₹80,417.36 | ₹15,237.04 | 0W / 3L | 6.02% |
+| **POSITIONAL_MTF** | ₹100,000.00 | ₹94,899.81 | 🔴 **-₹5,100.19** (-5.10%) | ₹80,407.97 | ₹15,237.04 | 0W / 3L | 6.02% |
 | **FNO_OPTIONS** | ₹100,000.00 | ₹39,632.75 | 🔴 **-₹60,367.25** (-60.37%) | ₹39,632.75 | ₹0.00 | 0W / 11L | 65.26% |
 | **ARBITRAGE_PAIR** | ₹100,000.00 | ₹111,253.83 | 🟢 **+₹11,253.83** (+11.25%) | ₹111,253.83 | ₹0.00 | 4W / 3L | 16.82% |
 
@@ -52,6 +52,7 @@
 | **INTRADAY_ORB** | HAL (MIS 5x) `LONG` x30 | 5458.00 → 5420.35 | `STOP_LOSS` | ₹68.78 | 🔴 -₹1,198.28 | 2026-12-18 10:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2027-01-01 09:22 IST]** OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly.
 - **[2026-12-31 16:58 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-31 16:07 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-31 15:30 IST]** [ARBITRAGE_PAIR] CLOSED TCS/INFY (IT Largecap Pair) LONG_SPREAD x1 (PAIR_TARGET) | 226.62 -> 231.86 | Net: ₹+17,704.20
@@ -63,4 +64,3 @@
 - **[2026-12-31 09:19 IST]** OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly.
 - **[2026-12-30 16:53 IST]** NSE Equity & F&O Market CLOSED (Mon–Fri 09:15–15:30 IST) — auto-trading activates immediately at 09:15 IST open.
 - **[2026-12-30 16:02 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
-- **[2026-12-30 15:17 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
