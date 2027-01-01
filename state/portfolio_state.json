@@ -5,22 +5,22 @@
   "duration_days": 15,
   "day_number": 15,
   "campaign_completed": true,
-  "last_updated_ist": "2027-01-01 09:22 IST",
-  "last_updated_ts": 1798775534,
+  "last_updated_ist": "2027-01-01 10:26 IST",
+  "last_updated_ts": 1798779376,
   "starting_capital": 700000.0,
-  "equity": 635152.33,
+  "equity": 635515.73,
   "cash_inr": 620660.49,
   "margin_used_inr": 15237.04,
   "realized_pnl_inr": -58484.55,
-  "unrealized_pnl_inr": -745.2,
+  "unrealized_pnl_inr": -381.8,
   "total_fees_inr": 5617.92,
   "peak_equity": 700000.0,
   "max_drawdown_pct": 11.26,
   "wins": 19,
   "losses": 39,
-  "macro_regime": "NORMAL | NIFTY 25197.85 (-0.44%) | IndiaVIX 13.60 | USD/INR 93.61",
+  "macro_regime": "LOW_VOL | NIFTY 25248.4 (-0.24%) | IndiaVIX 13.46 | USD/INR 93.55",
   "shock_mode": false,
-  "india_vix": 13.6,
+  "india_vix": 13.46,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -76,11 +76,11 @@
     },
     "POSITIONAL_MTF": {
       "starting_capital": 100000.0,
-      "equity": 94899.81,
+      "equity": 95263.21,
       "cash_inr": 80407.97,
       "margin_used_inr": 15237.04,
       "realized_pnl_inr": -3507.05,
-      "unrealized_pnl_inr": -745.2,
+      "unrealized_pnl_inr": -381.8,
       "total_fees_inr": 847.94,
       "peak_equity": 100700.49,
       "max_drawdown_pct": 6.02,
@@ -124,7 +124,7 @@
       "initial_qty": 23,
       "remaining_qty": 23,
       "entry_price": 1656.2,
-      "live_price": 1623.8,
+      "live_price": 1639.6,
       "initial_sl": 1604.9,
       "sl_price": 1604.9,
       "t1_price": 1733.15,
@@ -133,7 +133,7 @@
       "margin_locked_inr": 15237.04,
       "borrowed_inr": 22855.56,
       "last_interest_date": "2027-01-01",
-      "unrealized_pnl_inr": -745.2,
+      "unrealized_pnl_inr": -381.8,
       "t1_hit": false,
       "breakeven_armed": false,
       "reason": "MTF 2.5x Stage Leader",
@@ -2263,13 +2263,13 @@
     {
       "time_ist": "2027-01-01 09:22 IST",
       "equity": 635152.33
+    },
+    {
+      "time_ist": "2027-01-01 10:26 IST",
+      "equity": 635515.73
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-17 09:55 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
-    },
     {
       "time_ist": "2026-12-17 09:55 IST",
       "message": "[INTRADAY_ORB] OPENED MARUTI SHORT x9 @ 13273.00 | SL 13393.80 | T1 13091.85 | T2 12934.80 (09:45 ORB Short + VWAP)"
@@ -2745,6 +2745,10 @@
     {
       "time_ist": "2027-01-01 09:22 IST",
       "message": "OFFLINE CATCH-UP: Replayed 2 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2027-01-01 10:26 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
     }
   ]
 }
